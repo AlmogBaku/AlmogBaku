@@ -23,4 +23,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://almogbaku.com/sitemap.xml
-Llms-Txt: https://almogbaku.com/llms.txt
+# LLM-readable version of this site: https://almogbaku.com/llms.txt

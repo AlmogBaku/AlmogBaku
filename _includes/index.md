@@ -1,151 +1,146 @@
-# README
+# Almog Baku
 
-[![Follow on X](https://img.shields.io/badge/@AlmogBaku-000?style=for-the-badge&logo=x&logoColor=white)][x]
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)][linkedin]
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)][github]
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)][mailto]
+> Everyone has an AI demo. I lead the teams that ship.
 
-Hi, I'm Almog - a hands-on AI engineering expert, doing AI for almost a decade - since long before LLMs - with
-dozens of LLM apps and agents deployed to production.
+Hi, I'm Almog – a hands-on AI engineering expert, doing AI for almost a decade – since long before LLMs – with dozens
+of LLM apps and agents deployed to production.
 
-- Author of **[The LLM Triangle Principle][ltp]** - a framework for building reliable LLM applications in production.
-- Founder of [**GenAI Israel**](https://llm.org.il) - the largest LLM developers community in Israel (8,000+ members).
-- **Serial founder and Kubernetes contributor since 2016** - production-grade distributed-systems scars, now applied
-  to how I build AI.
+- Author, [The LLM Triangle Principle][ltp]
+- Founder, [GenAI Israel](https://llm.org.il)
+- Serial founder
+- AWS Superstar for AI
 
-I hack, build, write, and speak - often bluntly - about what actually breaks when you run AI agents in production,
-and what it takes to make them reliable.
+I build agents that run in production, and I write and talk about it bluntly. Mostly about what broke, and what it took
+to make it stop breaking.
 
-### Areas of Expertise
+I've contributed to Kubernetes since 2016. That's where I got my distributed-systems scars, and I bring them to every AI
+system I build.
 
-- 🧠 AI - LLM apps and agents engineered to survive real users: evals, feedback loops, reliability
-- 🏗️ AI Infrastructure - the plumbing that keeps models fast, cheap, and observable in production
-- ☁️ Cloud-Native - Kubernetes-native systems that scale without drama
-- 📐 Software Architecture at Scale - distributed systems that hold up under real-world load
-- 🔐 Cyber + AI - years in the cyber market: AI that's secure, and security that's (artificially) intelligent
+Work with me: [email][mailto] · [office hours][office-hours] (free, for the community) ·
+[LinkedIn][linkedin] · [GitHub][github] · [X][x]
 
----
+## What I lead
 
-## Publications
+- **AI SDLC** – How your team builds with AI, from the first experiment to production. I care most about evals and
+  feedback loops, because that's where it usually breaks.
+- **Architecture** – LLM apps and agents that hold up once real users and real load hit them.
+- **AI infrastructure** – The plumbing under the models. I keep it fast, cheap, and easy to look into when something
+  goes wrong.
+- **Teams** – I lead as a fractional CTO, and I run hands-on workshops so your team can build it themselves.
+- **Processes** – The agents, tools and methodologies an organization needs, shaped to fit its existing DNA.
+- **Cyber + AI** – AI that's secure, and security that's (artificially) intelligent. I did years in cyber with Cyren,
+  Avalor, Miggo, Backline, Shift, Guardz, and more.
 
-1. **[The LLM Triangle Principle: Software Design Principles for Reliable LLM Apps][ltp]** <br />
-   Software design principles for reliable, high-performing LLM apps - a framework for bridging the gap between a
-   slick demo and production-grade performance.
-2. **[Building LLM Apps: A Step-By-Step Guide][llm-dev-proc]** <br />
-   The end-to-end LLM development process - from first experiment to production.
-3. **[8 Practical Prompt Engineering Tips for Better LLM Apps][le-tips]** <br />
-   Field-tested prompt engineering tips - no folklore, just what worked.
-4. **[Effective AI Infrastructure Explained][ft-platform]** <br />
-   What modern AI infrastructure actually needs to do for the ML lifecycle.
-5. **Talks** <br />
-   From time to time, I give talks on various meetups, podcasts and conferences. You can find some of them on my
-   [LinkedIn][linkedin] profile. Make sure to follow me to get updates on upcoming talks.
+I founded [GenAI Israel](https://llm.org.il), Israel's largest community of AI builders. 9,000+ members.
 
-## As Seen On
+## Worked with, advised, partnered with
 
-Want me on your stage or podcast? Reach out via [Email][mailto].
+Lemonade, Cyren, Bank Leumi,
+AWS, Avalor, Backline, Blink, Miggo, Guardz, Shift Security, Radiant Security, Lumigo, Kelet, TailorMed, Natun.ai,
+Uplifted, Proceed, Rimoto.
 
-Recent appearances include:
+## On stage and in print
 
-* [**AI Dev TLV '25** - Talk](https://www.youtube.com/watch?v=pxeWtRgIbd0) (English) / Feedback Is All You Need - How
-  to Build Agents That Learn on the Job - a talk I gave at AI Dev TLV '25 about building AI agents that improve
-  through feedback loops while on the job.
-* [**AI Engineer Summit (Online track)** - Talk](https://www.youtube.com/watch?v=ro5HkZvzfiQ) (English) / The LLM
-  Triangle: Engineering
-  Principles for Robust AI Applications - a talk I gave at the AI Engineer Summit about the LLM Triangle principles and
-  how to architect reliable AI apps in a production-grade manner.
-* [**AI Dev TLV '24** - Talk](https://youtu.be/84XEIQjTH3A?si=XgKn40azvpZHfRu6) (Hebrew) / The LLM Triangle: Engineering
-  Principles for Robust AI Applications - a talk I gave at the AI Dev TLV '24 conference about the LLM Triangle
-  principles and how to architect reliable AI apps in a production-grade manner.
-* [**LangTalk E35**](https://open.spotify.com/episode/6msIT1pr4rCCYi1vnsXCtw?si=90bOkfTuSMKIkU_RYV7UwQ) (Hebrew) / LLM
-  Applications Developer Guide - An end to end guide on how to get started and deploy to production your llm app
-* [**ExplAInable Podcast **](https://www.podbean.com/ew/pb-a2gr4-1984c3c) (Hebrew) / Are Evals a Scam? Feedback is All You Need
-  How to effectively get working AI Agents when you don't know what you don't know. *Discussing the importance of feedback loops and
-  importance of looking at real user data to improve your LLM applications.*
-* [**Making Software (Osim Tochna) E165**](https://www.osimhistoria.com/software/ep165-llm) (Hebrew) / From a PoC to a
-  product - the hidden challenges of deploying LLM applications
-* [**AI In Production Conference** - Talk](https://home.mlops.community/public/videos/how-to-build-llm-native-apps-with-the-magic-triangle-blueprint) (
-  English) / How to Build LLM-native Apps with The LLM Triangle Blueprint - a talk I gave at the AI In Production
-  Conference about the LLM Triangle principles and how to architect reliable AI apps in a production-grade manner.
-* [**The MLOps Podcast /🫣 Is Data Science a dying job?**](https://open.spotify.com/episode/5j9513kijaRxJ30ixcFpTE) (
-  English) - About Kubernetes, Large Language Models (LLMs), how to get them into production, and how data is becoming a
-  more central piece of the ML landscape.
-* [**AI Infra Stories**](https://creators.spotify.com/pod/show/ai-infra-stories/) (English) - A podcast about AI
-  infrastructure, where I hosted world-class AI infrastructure experts to discuss the latest trends and challenges in AI
-  infrastructure.
-* And many more... 🚀
+### Talks and podcasts
 
-## Open Source Contributions
+- [FML. My Plan Slopped to 10 Pages: Visual Plans to the Rescue](https://github.com/AlmogBaku/visual-plan) – Geektime
+  Evolve to AI, Nov 2026. 1,000+ developers in the hall, people sat on the floor. Talk.
+- [Your First Agent Will Fail. Build for It.](https://www.thenewdefault.com/blog/your-first-agent-will-fail-build-for-it-)
+  – THENEW_DEFAULT, 2026. Video, in English.
+- [Feedback Is All You Need: How to Build Agents That Learn on the Job](https://www.youtube.com/watch?v=pxeWtRgIbd0) –
+  AI Dev TLV '25. Talk, in English.
+- [The LLM Triangle: Engineering Principles for Robust AI Applications](https://www.youtube.com/watch?v=ro5HkZvzfiQ) –
+  AI Engineer Summit, online track. Talk, in English.
+- [How to Build LLM-native Apps with The LLM Triangle Blueprint](https://home.mlops.community/public/videos/how-to-build-llm-native-apps-with-the-magic-triangle-blueprint)
+  – AI In Production Conference. Talk, in English.
+- [The LLM Triangle: Engineering Principles for Robust AI Applications](https://youtu.be/84XEIQjTH3A?si=XgKn40azvpZHfRu6)
+  – AI Dev TLV '24. Talk, in Hebrew.
+- [LLM Applications Developer Guide](https://open.spotify.com/episode/6msIT1pr4rCCYi1vnsXCtw?si=90bOkfTuSMKIkU_RYV7UwQ)
+  – LangTalk, episode 35. Podcast, in Hebrew.
+- [Are Evals a Scam? Feedback Is All You Need](https://www.podbean.com/ew/pb-a2gr4-1984c3c) – ExplAInable Podcast.
+  Podcast, in Hebrew.
+- [From a PoC to a Product: The Hidden Challenges of Deploying LLM Applications](https://www.osimhistoria.com/software/ep165-llm)
+  – Making Software (Osim Tochna), episode 165. Podcast, in Hebrew.
+- [Is Data Science a Dying Job?](https://open.spotify.com/episode/5j9513kijaRxJ30ixcFpTE) – The MLOps Podcast. Podcast,
+  in English.
+- [AI Infra Stories](https://creators.spotify.com/pod/show/ai-infra-stories/) – Podcast I hosted with world-class AI
+  infrastructure experts, in English.
 
-I've been an active contributor to open source projects for over 15 years, regularly participating in various projects.
-My contributions range from creating new tools to maintaining major projects, or just sending PRs for bugs 🙃
+### Writing
 
-### Notable contributions:
+- [The LLM Triangle Principle][ltp] – Software design principles for reliable, high-performing LLM apps – a framework
+  for bridging the gap between a slick demo and production-grade performance. Towards Data Science.
+- [How Kelet AI Built a Durable Agent That Debugs Durable Agents](https://temporal.io/blog/we-built-a-durable-agent-debugs-durable-agents)
+  – Guest post on the Temporal blog, 2026.
+- [Building LLM Apps: A Step-By-Step Guide](https://medium.com/@AlmogBaku/building-llm-apps-a-clear-step-by-step-guide-1fe1e6ef60fd)
+  – From first experiment to production. Medium.
+- [8 Practical Prompt Engineering Tips for Better LLM Apps](https://medium.com/@AlmogBaku/8-practical-prompt-engineering-tips-for-better-llm-apps-430eef9b0950)
+  – No folklore, just what worked. Medium.
+- [Effective AI Infrastructure Explained](https://towardsdatascience.com/effective-ai-infrastructure-or-why-feature-store-is-not-enough-3b6b47edcd35)
+  – What AI infrastructure needs to do for the ML lifecycle. Towards Data Science.
 
-- **Creator of [Raptor.ml](https://github.com/raptor-ml/raptor)**: An AI infrastructure project that helps to build and
-  deploy AI to production - the gap between data science and engineering.
-- **Author of [openai-streaming](https://github.com/AlmogBaku/openai-streaming)**: A Python library simplifying
-  interactions with LLM Streaming API, including for tool using purposes.
-- **[Kubernetes](https://kubernetes.io/) Maintainer**: Active contributor since 2016, focusing on cloud-native big data
-  solutions and Kubernetes Native architectures.
-- **[pytest-evals](https://github.com/AlmogBaku/pytest-evals)**: A pytest plugin for running and analyzing LLM
-  evaluation tests.
-- **[LLM Playground](https://github.com/AlmogBaku/llm-playground)**: An interface to play/compare different LLM models
-  directly from your browser.
-- **Various Contributions**: Ongoing involvement in multiple open source projects, consistently pushing for advancements
-  in technology and knowledge sharing.
+## My podcast: Artificial Thoughts
 
----
+The GenAI Israel podcast. I sit down with the builders who push AI forward, to talk about the ideas shaping what comes
+next and what it takes to make them real. No hype. No news recaps. Original thinking, backed by real stories.
 
-## Services
+[Listen](https://llm.org.il/podcast) · [Spotify](https://open.spotify.com/show/7Fp1mBqy1fEY4CHYuthWj1) ·
+[Apple Podcasts](https://podcasts.apple.com/podcast/id6837874380) ·
+[Amazon Music](https://music.amazon.com/podcasts/3a1c337d-8fce-4de7-8ed7-761ba5015993/artificial-thoughts-a-genai-israel-podcast)
 
-I help startups move fast, enterprises scale AI, and investors make smart AI bets. Consultant, exec, or hands-on
-builder - whichever the problem needs.
+## Open source
 
-1. **Fractional CTO / "CTO-team for hire"** (2-3 days/week, hourly rate) <br />
-   Move fast in the right direction on AI and infrastructure - executive-level leadership, part-time, without the
-   full-time cost.
-2. **Workshops** <br />
-   Giving your team the skills and tools that create real value - hands-on workshops on AI Engineering, AI SDLC, and
-   Agents.
-3. **AI Transformation** <br />
-   Unlocking the real value of AI agents inside your organization - designing and building the agents, tools,
-   processes, and methodologies your team needs, shaped to fit your company's existing DNA (not bolted on top of it).
-4. **Technical Talks** <br />
-   Practical, battle-tested insights on AI infrastructure and large-scale LLM applications - delivered as conference
-   talks and panels.
-5. **Strategic Consulting** <br />
-   A trusted advisor on AI investment and strategy decisions - from high-stakes calls to lighter, ad-hoc guidance,
-   drawing on expertise across engineering, infrastructure, and leadership.
+An active open source contributor for over 15 years: creating new tools, maintaining major projects, or just sending
+PRs for bugs.
 
----
+- [aos](https://github.com/AlmogBaku/aos) – The batteries for your agent harness: a kit for building your own personal
+  assistant.
+- [visual-plan](https://github.com/AlmogBaku/visual-plan) – An agent skill: the design of one change as one
+  interactive page. See it, answer it, lock it.
+- [debug-skill](https://github.com/AlmogBaku/debug-skill) – Lets your coding agent debug like a human developer:
+  breakpoints, stepping through code, evaluating expressions.
+- [ContextSaver](https://github.com/AlmogBaku/ContextSaver) – Stops Claude Code from wasting tokens on useless work, in
+  real time.
+- [pytest-evals](https://github.com/AlmogBaku/pytest-evals) – A pytest plugin for running and analyzing LLM evaluation
+  tests.
+- [Raptor.ml](https://github.com/raptor-ml/raptor) – Creator. AI infrastructure that helps build and deploy AI to
+  production, closing the gap between data science and engineering.
+- [openai-streaming](https://github.com/AlmogBaku/openai-streaming) – Author. A Python library simplifying interactions
+  with LLM streaming APIs, tool use included.
+- [Kubernetes](https://kubernetes.io/) – Contributor since 2016, focused on cloud-native big data and Kubernetes-native
+  architectures.
 
-## Get in Touch
+## Working with me
 
-Connect with me on [LinkedIn][linkedin], [GitHub][github], or via
-[Email][mailto], follow me on [X][x] for updates, or simply self-service schedule a meeting with me during my [Office
-Hours][office-hours].
+Startups bring me in to move fast, enterprises to scale AI, and investors to check their AI bets. I show up as a
+consultant, an exec, or a builder, whatever the problem needs.
 
-### [Office Hours][office-hours]
+- **Fractional CTO** ("CTO-team for hire") – I'm your CTO for AI and infra, part-time. I make the hard calls with your
+  execs, and you don't pay for a full-timer.
+- **Workshops** – Hands-on workshops on AI engineering, AI SDLC and agents. We write code in the room, on your real
+  problems.
+- **AI transformation** – I help you get real work out of AI agents inside your company. I design and build the agents,
+  tools and processes with your team, so they fit how you already work instead of getting bolted on.
+- **Technical talks** – I speak at conferences and on panels about AI infra and LLM apps at scale. My favorite part is
+  the war stories: what broke in production, and how we fixed it.
+- **Strategic consulting** – Advice on AI investment and strategy. Sometimes it's a big call, sometimes a quick sanity
+  check, and I bring engineering, infra and leadership experience to both.
 
-I offer free [Office Hours][office-hours] for engineers, founders, and investors - bring a real problem, leave with a
-real plan.
+[Email me][mailto].
 
+## Office hours
 
-[linkedin]: https://www.linkedin.com/in/almogbaku/
+It's free, and it's for the community. Engineers, founders, investors: grab a slot, bring the problem you're stuck on,
+and we'll work it out together. [Pick a slot][office-hours].
 
-[github]: https://github.com/AlmogBaku
+## Get in touch
 
-[x]: https://x.com/AlmogBaku
-
-[mailto]: mailto:almog.baku@gmail.com
+Got a project for me, or a stage or podcast I should be on? [Email me][mailto]. For updates, follow me on
+[LinkedIn][linkedin] or [X][x].
 
 [ltp]: https://towardsdatascience.com/the-llm-triangle-principles-to-architect-reliable-ai-apps-d3753dd8542e
-
-[llm-dev-proc]: https://medium.com/@AlmogBaku/building-llm-apps-a-clear-step-by-step-guide-1fe1e6ef60fd
-
-[le-tips]: https://medium.com/@AlmogBaku/8-practical-prompt-engineering-tips-for-better-llm-apps-430eef9b0950
-
-[ft-platform]: https://towardsdatascience.com/effective-ai-infrastructure-or-why-feature-store-is-not-enough-3b6b47edcd35
-
+[mailto]: mailto:almog.baku@gmail.com
 [office-hours]: https://cal.com/almogbaku/office-hours
+[linkedin]: https://www.linkedin.com/in/almogbaku/
+[github]: https://github.com/AlmogBaku
+[x]: https://x.com/AlmogBaku
