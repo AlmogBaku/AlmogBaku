@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almog Baku – AI engineering leader &amp; fractional CTO | GenAI Israel</title>
+<meta name="description" content="Everyone has an AI demo. I lead the teams that ship. Fractional CTO, AI workshops and LLM architecture, from the founder of GenAI Israel.">
+<link rel="canonical" href="https://almogbaku.com/">
+<link rel="describedby" href="/llms.txt" type="text/markdown">
+<link rel="alternate" href="/llms.txt" type="text/markdown" title="Almog Baku, for LLMs and agents">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://almogbaku.com/">
+<meta property="og:title" content="Almog Baku – Everyone has an AI demo. I lead the teams that ship.">
+<meta property="og:description" content="Everyone has an AI demo. I lead the teams that ship. Fractional CTO, AI workshops and LLM architecture, from the founder of GenAI Israel.">
+<meta property="og:image" content="https://almogbaku.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@AlmogBaku">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("/assets/fonts/schibsted-grotesk-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("/assets/fonts/schibsted-grotesk-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  @font-face { font-family: "Schibsted Grotesk"; font-style: italic; font-weight: 400 900; font-display: swap; src: url("/assets/fonts/schibsted-grotesk-italic-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Schibsted Grotesk"; font-style: italic; font-weight: 400 900; font-display: swap; src: url("/assets/fonts/schibsted-grotesk-italic-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+  :root {
+    --night: #090909;    /* the sweater's night colourway: black, hot pink, mustard, bleach */
+    --pink: #f66274;
+    --mustard: #dda032;
+    --bleach: #fdfafa;
+    --soft: #cfc8d2;
+    --sans: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --wide: 72rem;
+    --pad: clamp(1.25rem, 4vw, 3rem);
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    background: var(--night);
+    color: var(--bleach);
+    scrollbar-color: var(--pink) var(--night);
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+  body { margin: 0; font-family: var(--sans); font-size: 1.125rem; line-height: 1.55; overflow-x: hidden; }
+
+  /* literal colours: some browsers do not resolve custom properties inside ::selection, which leaves the highlight invisible */
+  ::selection { background: #f66274; color: #090909; }
+
+  .wrap { max-width: var(--wide); margin: 0 auto; padding-inline: var(--pad); }
+
+  /* ---------- knitted bands ---------- */
+  .knit { image-rendering: pixelated; background-repeat: repeat-x; }
+  .rule { height: 6px; background: var(--pink); }
+  .meander { height: 42px; background-image: url(assets/meander.png); background-size: 24px 18px; background-position: center; }
+  .scene { height: 256px; background-image: url(assets/scene.png); background-size: 508px 256px; background-position: 50% 0; }
+  @media (prefers-reduced-motion: no-preference) {
+    .scene { animation: round-the-body 70s linear infinite; }
+    .scene.back { animation-direction: reverse; }
+  }
+  @keyframes round-the-body { to { background-position: calc(50% - 508px) 0; } }
+
+  /* ---------- links ---------- */
+  a {
+    color: var(--bleach);
+    text-decoration-line: underline; text-decoration-color: var(--pink);
+    text-decoration-thickness: 2px; text-underline-offset: 0.22em;
+    transition: background-color 140ms var(--ease), color 140ms var(--ease);
+  }
+  a:hover { background: var(--pink); color: var(--night); }
+  a:focus-visible { outline: 3px solid var(--bleach); outline-offset: 3px; }
+
+  /* ---------- bar ---------- */
+  .bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 2rem; padding-block: 1.5rem 0; }
+  .name { display: flex; align-items: center; gap: 0.9rem; font-weight: 800; font-size: 1.35rem; letter-spacing: -0.01em; text-decoration: none; }
+  .name img { display: block; width: 76px; height: auto; }
+  .name a { text-decoration: none; }
+  .name a:hover { background: none; color: var(--mustard); }
+  .bar nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.75rem; font-weight: 600; font-size: 1rem; margin-left: auto; }
+  .cta.navcta { font-size: 1rem; padding: 0.8rem 1.1rem; box-shadow: 4px 4px 0 var(--pink); }
+  .cta.navcta:hover { box-shadow: 2px 2px 0 var(--pink); transform: translate(2px, 2px); }
+
+  /* ---------- hero ---------- */
+  .hero { padding-block: clamp(2rem, 4.5vw, 3.5rem) clamp(3rem, 6vw, 4.5rem); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 25rem); column-gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+  h1 { margin: 0; font-size: clamp(2.6rem, 5.6vw, 4.75rem); line-height: 0.98; font-weight: 800; letter-spacing: -0.03em; text-wrap: balance; }
+  h1 em { font-style: normal; color: var(--pink); }
+  h1 .h1a, h1 .h1b { display: block; }
+  h1 .h1b { margin-top: 0.3em; }
+  h1 .nw { white-space: nowrap; }
+  @media (max-width: 359px) { h1 .nw { white-space: normal; } }
+  @media (max-width: 380px) { .bar nav { gap: 1rem; font-size: 0.95rem; } .name a { font-size: 1.15rem; } }
+  .lede { margin: 1.75rem 0 0; font-size: 1.35rem; line-height: 1.4; max-width: 34rem; text-wrap: pretty; }
+  .roles { margin: 1.75rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; font-weight: 700; color: var(--mustard); }
+  .shot { margin: 0.75rem 0 0; position: relative; }
+  .shot img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 6px solid var(--bleach); box-shadow: 14px 14px 0 var(--pink); background: #2a2a2a; }
+
+  /* ---------- the statement ---------- */
+  .say { padding-block: clamp(3.5rem, 8vw, 6rem) 0; max-width: 58rem; }
+  .say p { margin: 0; font-weight: 800; font-size: clamp(1.7rem, 3.6vw, 2.9rem); line-height: 1.12; letter-spacing: -0.025em; text-wrap: balance; }
+  .say em { font-style: normal; color: var(--pink); }
+  .say .scars { margin-top: 1.5rem; font-weight: 400; font-size: 1.35rem; line-height: 1.4; letter-spacing: 0; max-width: 40rem; color: var(--soft); text-wrap: pretty; }
+
+  /* ---------- sections ---------- */
+  section { padding-block: clamp(4rem, 9vw, 6.5rem) 0; }
+  h2 { margin: 0 0 2.5rem; font-size: clamp(2rem, 4.2vw, 3.25rem); line-height: 1; font-weight: 800; letter-spacing: -0.025em; }
+  h2::before {
+    content: ""; display: block; width: 138px; height: 42px; margin: 0 0 1.1rem -4px;
+    background: url(assets/curl-pink.png) 0 0 / 138px 42px no-repeat; image-rendering: pixelated;
+  }
+  section:nth-of-type(even) h2::before { background-image: url(assets/curl-gold.png); }
+  section:nth-of-type(3n) h2::before { background-image: url(assets/curl-white.png); }
+  h3 { margin: 0; font-weight: 800; font-size: 1.5rem; line-height: 1.15; letter-spacing: -0.015em; color: var(--mustard); }
+
+  /* what I lead: six short cells */
+  .lead { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.75rem 3rem; }
+  .lead li { border-top: 6px solid var(--pink); padding-top: 1.1rem; }
+  .lead h3 { margin-bottom: 0.6rem; }
+  .lead p { margin: 0; font-size: 1.125rem; line-height: 1.45; text-wrap: pretty; }
+  .room figcaption strong { color: var(--bleach); }
+
+  .room { margin: clamp(3.5rem, 7vw, 5rem) 0 0; }
+  .room img { display: block; width: 100%; height: auto; border: 6px solid var(--bleach); box-shadow: 14px 14px 0 var(--mustard); }
+  .room figcaption { margin-top: 1.75rem; font-size: 1.2rem; line-height: 1.4; max-width: 44rem; color: var(--soft); }
+
+
+  /* where I've led: one moving row of names, full width */
+  #where { margin-inline: calc(50% - 50vw); }
+  .marquee { display: flex; overflow: hidden; border-block: 6px solid var(--pink); padding-block: 2rem; }
+  .marquee ul { flex: none; display: flex; align-items: center; gap: 4.5rem; margin: 0; padding: 0 2.25rem; list-style: none; }
+  .marquee li { flex: none; display: flex; align-items: center; }
+  .marquee img { display: block; height: 40px; width: auto; filter: brightness(0) invert(1); }
+  .marquee img.color { filter: none; }
+  .marquee span { font-weight: 800; font-size: 2.1rem; line-height: 1; letter-spacing: -0.03em; white-space: nowrap; }
+    .bar nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .marquee ul { animation: marquee 45s linear infinite; }
+    .marquee:hover ul { animation-play-state: paused; }
+  }
+  @keyframes marquee { to { transform: translateX(-100%); } }
+  @media (prefers-reduced-motion: reduce) {
+    .marquee { overflow: visible; }
+    .marquee ul { flex-wrap: wrap; flex: 1; gap: 1.75rem 3rem; padding-inline: var(--pad); }
+    .marquee ul[aria-hidden] { display: none; }
+  }
+
+  /* on stage and in print */
+  .proof { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: 4rem; row-gap: 3rem; }
+  .proof h3 { margin-bottom: 1.25rem; }
+  .list { margin: 0; padding: 0; list-style: none; }
+  .list li + li { margin-top: 1.1rem; }
+  .list a { font-weight: 700; font-size: 1.2rem; line-height: 1.3; }
+  .list span { display: block; color: var(--soft); font-size: 1rem; margin-top: 0.2rem; }
+  .more { margin-top: 1.5rem; }
+  .more summary {
+    display: inline-block; cursor: pointer; list-style: none;
+    font-weight: 800; font-size: 1rem; line-height: 1;
+    color: var(--night); background: var(--pink); padding: 0.85rem 1.1rem;
+    box-shadow: 5px 5px 0 var(--mustard);
+  }
+  .more summary::-webkit-details-marker { display: none; }
+  .more summary::after { content: " +"; }
+  .more[open] summary::after { content: " –"; }
+  .more summary:hover { background: var(--bleach); }
+  .more summary:focus-visible { outline: 3px solid var(--bleach); outline-offset: 3px; }
+  .more .list { margin-top: 1.5rem; }
+
+  /* working with me */
+  .offers { margin: 0; max-width: 54rem; }
+  .offers div { display: grid; grid-template-columns: 15rem minmax(0, 1fr); column-gap: 2.5rem; padding-block: 1.1rem; border-top: 2px solid color-mix(in srgb, var(--bleach) 28%, transparent); }
+  .offers dt { font-weight: 800; font-size: 1.2rem; line-height: 1.3; }
+  .offers dd { margin: 0; text-wrap: pretty; }
+  .offers dt small { display: block; font-weight: 600; font-style: normal; color: var(--mustard); }
+  .offers small { display: block; font-size: 1rem; color: var(--soft); font-style: italic; margin-top: 0.2rem; }
+
+  .intro { margin: -1rem 0 2rem; font-size: 1.3rem; line-height: 1.4; max-width: 42rem; text-wrap: pretty; }
+  .list.cols { columns: 2; column-gap: 4rem; max-width: 60rem; }
+  .list.cols li { break-inside: avoid; margin: 0 0 1.25rem; }
+  .pick { display: inline-block; font-weight: 800; line-height: 1; color: var(--night); background: var(--pink); text-decoration: none; padding: 0.95rem 1.3rem; box-shadow: 5px 5px 0 var(--mustard); }
+  .pick:hover { background: var(--bleach); color: var(--night); }
+  .touch strong { color: var(--mustard); }
+
+  /* pixel icons, drawn like the podcast page's: rows of pixels, 2px each, crisp edges */
+  .px { display: block; flex: none; }
+  .soc { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; padding: 0.35rem 0.6rem 0.35rem 0.35rem; }
+  .cta:has(.px) { display: inline-flex; align-items: center; justify-content: center; gap: 0.7rem; padding-block: 0.7rem; }
+
+  /* get in touch */
+  .hero .actions, #work .actions { margin-top: 1.75rem; }
+  .hero .roles { margin-top: 2rem; }
+  .alt, .alt:visited { display: inline-block; font-weight: 800; line-height: 1; color: var(--bleach); text-decoration: none; padding: calc(1.1rem - 2px) 1.1rem; border: 2px solid var(--bleach); transition: background-color 140ms var(--ease), color 140ms var(--ease); }
+  .alt:hover { background: var(--bleach); color: var(--night); }
+  .alt:focus-visible, .cta:focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+  .hero { grid-template-areas: "pitch shot" "go go" "roles roles"; }
+  .hero .pitch { grid-area: pitch; } .hero .shot { grid-area: shot; } .hero .go { grid-area: go; } .hero .roles { grid-area: roles; }
+  .go { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.6rem; margin-top: 2rem; font-weight: 800; }
+  .go .cta { margin-right: 0.6rem; }
+  @media (max-width: 1200px) {
+    .hero { grid-template-areas: "pitch shot" "go shot" "roles shot"; grid-template-rows: auto auto 1fr; }
+    .go, .hero .roles { align-self: start; }
+  }
+  .go a:not(.cta) { display: inline-flex; align-items: center; gap: 0.55rem; color: var(--bleach); text-decoration: none; padding: 0.35rem 0.6rem 0.35rem 0.35rem; }
+  .go a:not(.cta) .px { color: var(--pink); }
+  .go a:not(.cta) span { text-decoration: underline; text-decoration-color: var(--pink); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+  .go a:not(.cta):hover { background: var(--pink); color: var(--night); }
+  .go a:not(.cta):hover .px { color: var(--night); }
+  .go a:not(.cta):hover span { text-decoration-color: var(--night); }
+  .also { display: flex; flex-wrap: wrap; gap: 0.6rem 1.75rem; margin: 1.6rem 0 0; font-weight: 800; }
+  .also a { display: inline-flex; align-items: center; gap: 0.55rem; color: var(--bleach); text-decoration: none; padding: 0.35rem 0.6rem 0.35rem 0.35rem; margin-left: -0.35rem; }
+  .also a .px { color: var(--pink); }
+  .also a span { text-decoration: underline; text-decoration-color: var(--pink); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+  .also a:hover { background: var(--pink); color: var(--night); }
+  .also a:hover .px { color: var(--night); }
+  .also a:hover span { text-decoration-color: var(--night); }
+  .lead .px { color: var(--pink); width: 40px; height: 40px; margin-bottom: 0.8rem; }
+  .offers dt { display: flex; flex-wrap: wrap; align-items: center; align-content: start; column-gap: 0.7rem; }
+  .offers dt .px { color: var(--mustard); }
+  .offers dt small { flex-basis: 100%; padding-left: calc(28px + 0.7rem); }
+  .pick:has(.px) { display: inline-flex; align-items: center; gap: 0.6rem; padding-block: 0.75rem; }
+
+  /* podcast */
+  .pod { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 3rem; align-items: start; max-width: 60rem; }
+  .pod img { display: block; width: 100%; height: auto; border: 6px solid var(--bleach); box-shadow: 12px 12px 0 var(--mustard); }
+  .pod h3 { margin: 0 0 0.75rem; font-size: 1.6rem; line-height: 1.15; }
+  .pod p { margin: 0 0 1rem; max-width: 36rem; text-wrap: pretty; }
+  .pod .actions { margin-top: 1.5rem; gap: 0.9rem; }
+  .touch p { margin: 0; font-size: 1.35rem; line-height: 1.4; max-width: 38rem; text-wrap: pretty; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.1rem 1.75rem; margin-top: 2rem; font-weight: 600; }
+  .cta, .cta:visited {
+    display: inline-block; font-weight: 800; font-size: 1.125rem; line-height: 1;
+    color: var(--night); background: var(--mustard); text-decoration: none;
+    padding: 1.1rem 1.5rem; box-shadow: 6px 6px 0 var(--pink);
+    transition: transform 140ms var(--ease), box-shadow 140ms var(--ease), background-color 140ms var(--ease);
+  }
+  .cta:hover { background: var(--bleach); color: var(--night); transform: translate(3px, 3px); box-shadow: 3px 3px 0 var(--pink); }
+  .cta:active { transform: translate(6px, 6px); box-shadow: 0 0 0 var(--pink); }
+
+  /* ---------- hem ---------- */
+  .close { margin-top: clamp(4.5rem, 9vw, 7rem); }
+  .hem { background: var(--pink); color: var(--night); padding: 2.25rem var(--pad) 2.5rem; font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem 1.5rem; }
+  .hem img { display: block; width: 72px; height: auto; }
+  .hem p { margin: 0; }
+  .hem ::selection { background: #090909; color: #fdfafa; }
+  .hem a { color: var(--night); text-decoration-color: var(--night); }
+  .hem a:hover { background: var(--night); color: var(--bleach); }
+  .hem a:focus-visible { outline-color: var(--night); }
+
+  /* ---------- the plate ---------- */
+  .smash { all: unset; display: block; cursor: pointer; }
+  [data-plate], h2::before { cursor: pointer; }
+  .smash:focus-visible { outline: 3px solid var(--bleach); outline-offset: 3px; }
+  .name .smash img { transition: transform 140ms var(--ease); }
+  .name .smash:hover img { transform: rotate(-8deg) scale(1.08); }
+  @media (prefers-reduced-motion: no-preference) { .name .smash { animation: nudge 7s var(--ease) 3s infinite; } }
+  @keyframes nudge { 0%, 88%, 100% { transform: rotate(0); } 91% { transform: rotate(-10deg); } 94% { transform: rotate(8deg); } 97% { transform: rotate(-4deg); } }
+  .plate { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 10; }
+  html.shake body > :not(.plate) { animation: shake 200ms steps(4); }
+  @keyframes shake { 25% { transform: translate(6px, -4px); } 50% { transform: translate(-6px, 4px); } 75% { transform: translate(4px, 5px); } }
+
+  /* ---------- narrower ---------- */
+  @media (max-width: 980px) {
+    .lead { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 17rem); }
+  }
+  @media (max-width: 700px) {
+    .name img { width: 52px; }
+    .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+    .bar nav { grid-column: 1 / -1; margin-left: 0; flex-wrap: wrap; gap: 0 1.25rem; width: 100%; padding-bottom: 0.25rem; white-space: nowrap; }
+    .cta.navcta { grid-row: 1; grid-column: 2; justify-self: end; width: auto; font-size: 0.95rem; padding: 0.75rem 0.9rem; }
+    .bar nav { grid-row: 2; }
+    .bar .name { min-width: 0; }
+    .name a { white-space: nowrap; }
+    .bar .name img { width: 44px; height: auto; }
+    .cta.navcta { font-size: 0.88rem; padding: 0.7rem 0.8rem; box-shadow: 3px 3px 0 var(--pink); }
+    .bar nav a { display: inline-flex; align-items: center; min-height: 44px; }
+    .hero { grid-template-columns: 1fr; row-gap: 0; grid-template-areas: "pitch" "go" "roles" "shot"; }
+    .hero .shot { margin-top: 2.5rem; }
+    .go { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+    .go .cta { margin: 0 0 0.75rem; }
+    .shot { max-width: 21rem; }
+    .shot img { box-shadow: 9px 9px 0 var(--pink); }
+    .lede { font-size: 1.2rem; }
+    .scene { height: 192px; background-size: 381px 192px; }
+    @keyframes round-the-body { to { background-position: calc(50% - 381px) 0; } }
+    h2 { margin-bottom: 2rem; }
+    .lead { grid-template-columns: 1fr; gap: 1.75rem; }
+    .room img { box-shadow: 9px 9px 0 var(--mustard); border-width: 4px; }
+    .proof { grid-template-columns: 1fr; }
+    .offers div { display: block; }
+    .offers dt { margin-bottom: 0.3rem; }
+    .hero .actions, #work .actions { margin-top: 1.75rem; }
+  .hero .roles { margin-top: 2rem; }
+  .touch p { font-size: 1.2rem; }
+    .cta { width: 100%; text-align: center; }
+    .pod { grid-template-columns: 1fr; gap: 2rem; }
+    .pod img { max-width: 15rem; box-shadow: 9px 9px 0 var(--mustard); }
+    .marquee { padding-block: 1.5rem; }
+    .marquee ul { gap: 3rem; padding-inline: 1.5rem; }
+    .marquee img { height: 30px; }
+    .marquee img.color { filter: none; }
+  .marquee span { font-size: 1.6rem; }
+    .list.cols { columns: 1; }
+    .intro { font-size: 1.2rem; }
+  }
+
+  /* ---------- Demo mode: the page as everyone's AI demo, which then breaks ---------- */
+  .demo-word { font: inherit; color: inherit; letter-spacing: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline wavy var(--pink); text-decoration-thickness: 0.06em; text-underline-offset: 0.12em; }
+  .demo-word:hover { color: var(--pink); }
+  .demo-word:focus-visible { outline: 3px solid var(--bleach); outline-offset: 4px; }
+
+  .mode { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 70; display: flex; padding: 4px; gap: 2px; font: 800 0.95rem/1 var(--sans); color: var(--bleach); background: var(--night); border: 2px solid var(--bleach); box-shadow: 5px 5px 0 var(--pink); cursor: pointer; }
+  .mode .seg { padding: 0.6rem 0.8rem; }
+  .mode s { text-decoration-thickness: 2px; opacity: 0.6; margin-right: 0.15em; }
+  .mode .seg:first-child { background: var(--pink); color: var(--night); }
+  .mode[aria-pressed="true"] .seg:first-child { background: none; color: inherit; }
+  .mode[aria-pressed="true"] .seg:last-child { background: linear-gradient(90deg, #7c3aed, #06b6d4); color: #fff; }
+  .mode[aria-pressed="false"]:hover .seg:last-child { background: var(--bleach); color: var(--night); }
+  .mode[aria-pressed="true"]:hover .seg:first-child { background: var(--bleach); color: var(--night); }
+  .mode:focus-visible { outline: 3px solid var(--bleach); outline-offset: 4px; }
+  @media (prefers-reduced-motion: no-preference) { .mode { animation: nudge 7s var(--ease) 5s 2; } }
+
+  .acc, .toasts, .crash { display: none; }
+  html.demo { --pink: #a78bfa; --mustard: #67e8f9; --night: #0c0a1d; --sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  html.demo body { background: radial-gradient(60rem 40rem at 15% 0%, #7c3aed55, transparent 60%), radial-gradient(50rem 40rem at 90% 25%, #06b6d440, transparent 60%), radial-gradient(60rem 50rem at 50% 100%, #ec489933, transparent 60%), #0c0a1d; background-attachment: fixed; }
+  html.demo .rule { height: 1px; background: linear-gradient(90deg, transparent, #a78bfa, #67e8f9, transparent); }
+  html.demo .meander, html.demo .scene { display: none; }
+  html.demo h1, html.demo h2, html.demo h1 em { background: linear-gradient(90deg, #fff, #c4b5fd 55%, #67e8f9); -webkit-background-clip: text; background-clip: text; color: transparent; letter-spacing: -0.04em; }
+  html.demo .demo-word { text-decoration: none; }
+  html.demo h2::before { content: "✨ New"; width: auto; height: auto; display: table; margin: 0 0 1rem; padding: 0.35rem 0.8rem; background: #a78bfa22; border: 1px solid #a78bfa66; border-radius: 999px; font-size: 0.85rem; font-weight: 600; letter-spacing: 0; color: #ddd6fe; -webkit-text-fill-color: #ddd6fe; }
+  html.demo .cta, html.demo .cta:visited { border-radius: 999px; color: #fff; background: linear-gradient(90deg, #7c3aed, #06b6d4); box-shadow: 0 12px 40px -12px #7c3aedcc; }
+  html.demo .alt, html.demo .pick { border-radius: 999px; border: 1px solid #ffffff33; background: #ffffff10; color: #fff; box-shadow: none; }
+  html.demo .lead li { border: 1px solid #ffffff1f; border-radius: 20px; padding: 1.5rem; background: #ffffff0d; backdrop-filter: blur(12px); }
+  html.demo .shot img, html.demo .room img, html.demo .pod img { border: 0; border-radius: 28px; box-shadow: 0 30px 80px -24px #7c3aedcc; }
+  html.demo .marquee { border-block: 1px solid #ffffff1a; }
+  html.demo .offers div { border-top-color: #ffffff1a; }
+  html.demo .bar nav a, html.demo .go a:not(.cta) span, html.demo .list a { text-decoration: none; }
+  html.demo .go a:not(.cta) { border-radius: 999px; }
+  html.demo .hem { background: linear-gradient(90deg, #7c3aed, #06b6d4); color: #fff; }
+  html.demo .hem a { color: #fff; }
+  html.demo .marquee.panic ul { animation-duration: 2.5s !important; filter: blur(2px) hue-rotate(90deg); }
+
+  html.demo .acc { display: flex; position: fixed; z-index: 65; top: 1rem; right: 1rem; align-items: center; gap: 0.5rem; padding: 0.55rem 0.95rem; border-radius: 999px; background: #ffffff14; border: 1px solid #ffffff2e; backdrop-filter: blur(14px); color: #fff; font: 600 0.9rem/1 var(--sans); font-variant-numeric: tabular-nums; }
+  .acc b { color: #67e8f9; min-width: 3.4em; text-align: right; }
+  .acc.bad b { color: #fb7185; }
+  html.demo .toasts { display: flex; position: fixed; z-index: 65; top: 4rem; right: 1rem; width: min(22rem, calc(100vw - 2rem)); flex-direction: column; gap: 0.6rem; pointer-events: none; }
+  .toast { padding: 0.8rem 1rem; border-radius: 14px; border: 1px solid #fb718566; background: #2a0f1ee6; color: #ffe4e6; font: 600 0.92rem/1.35 var(--sans); box-shadow: 0 16px 40px -16px #000; }
+  .toast b { color: #fb7185; }
+
+  html.demo .crash:not([hidden]) { display: grid; }
+  .crash { position: fixed; z-index: 80; left: 50%; bottom: max(1rem, env(safe-area-inset-bottom)); width: min(44rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow: auto; transform: translateX(-50%); grid-template-columns: auto minmax(0, 1fr); gap: 0 1.5rem; padding: 1.5rem; background: #090909; color: #fdfafa; border: 4px solid #fdfafa; box-shadow: 10px 10px 0 #f66274; font-family: "Schibsted Grotesk", sans-serif; }
+  .crash pre { grid-column: 1 / -1; margin: 0 0 1.25rem; padding: 1rem; overflow-x: auto; background: #1a1a1a; color: #fdfafa; font: 0.82rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre; }
+  .crash pre i { font-style: normal; color: #f66274; }
+  .crash img { width: 88px; height: auto; image-rendering: pixelated; }
+  .crash .crash-h { margin: 0 0 0.4rem; font-size: 2rem; color: #fdfafa; background: none; -webkit-text-fill-color: #fdfafa; letter-spacing: -0.025em; }
+  
+  .crash p { margin: 0 0 1rem; line-height: 1.45; }
+  .crash .crash-h { font-weight: 800; line-height: 1; }
+  .crash .back { font: 800 1.05rem/1 "Schibsted Grotesk", sans-serif; color: #090909; background: #dda032; border: 0; padding: 1rem 1.3rem; box-shadow: 6px 6px 0 #f66274; cursor: pointer; border-radius: 0; }
+  .crash .back:hover { background: #fdfafa; }
+  .crash .back:focus-visible { outline: 3px solid #fdfafa; outline-offset: 4px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .crash:not([hidden]) { animation: crash-in 600ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .toast { animation: toast-in 420ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+  }
+  @keyframes crash-in { from { transform: translate(-50%, 120%) rotate(-4deg); } to { transform: translate(-50%, 0); } }
+  @keyframes toast-in { from { transform: translateX(110%); opacity: 0; } }
+
+  /* more slop: announcement bar, launch badge, vanity metrics, a chatbot, a cookie banner, sparkles */
+  .slop { display: none; }
+  html.demo .announce { display: block; padding: 0.7rem 1rem; text-align: center; font: 600 0.92rem/1.3 var(--sans); color: #fff; text-decoration: none; background: linear-gradient(90deg, #7c3aed, #db2777, #06b6d4); }
+  html.demo .badge { display: inline-flex; gap: 0.5rem; align-items: center; margin-bottom: 1.25rem; padding: 0.4rem 0.9rem 0.4rem 0.45rem; border-radius: 999px; background: #ffffff12; border: 1px solid #ffffff2e; font: 600 0.9rem/1 var(--sans); color: #e9d5ff; }
+  .badge b { padding: 0.3rem 0.55rem; border-radius: 999px; background: linear-gradient(90deg, #7c3aed, #06b6d4); color: #fff; }
+  html.demo .metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+  .metrics li { padding: 1rem; border-radius: 16px; background: #ffffff0d; border: 1px solid #ffffff1f; font: 500 0.8rem/1.3 var(--sans); color: #c4b5fd; }
+  .metrics b { display: block; font-size: 1.6rem; line-height: 1.1; color: #fff; letter-spacing: -0.03em; }
+  html.demo .lead .px { display: none; }
+  html.demo .bot { display: block; position: fixed; z-index: 66; right: 1rem; bottom: 5.25rem; width: 20rem; padding: 1rem 1rem 1.1rem; border-radius: 20px 20px 4px 20px; background: #1b1638f0; border: 1px solid #a78bfa55; color: #f5f3ff; font: 500 0.95rem/1.4 var(--sans); box-shadow: 0 20px 60px -20px #7c3aed; backdrop-filter: blur(14px); }
+  .bot strong { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem; font-size: 0.85rem; color: #c4b5fd; }
+  .bot strong::before { content: ""; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: #4ade80; box-shadow: 0 0 10px #4ade80; }
+  .bot .dots { letter-spacing: 0.2em; color: #a78bfa; }
+  html.demo .cookie { display: flex; position: fixed; z-index: 67; left: 50%; bottom: 5rem; width: min(34rem, calc(100vw - 2rem)); transform: translateX(-50%); flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; padding: 1rem 1.1rem; border-radius: 18px; background: #f5f3ff; color: #1e1b4b; font: 500 0.95rem/1.4 var(--sans); box-shadow: 0 24px 60px -20px #000; }
+  .cookie p { flex: 1 1 16rem; margin: 0; }
+  .cookie button { font: 700 0.9rem/1 var(--sans); padding: 0.7rem 1rem; border: 0; border-radius: 999px; color: #fff; background: linear-gradient(90deg, #7c3aed, #06b6d4); cursor: pointer; }
+  html.demo .cookie[hidden], html.demo .bot[hidden] { display: none; }
+  .sparkle { position: fixed; z-index: 90; pointer-events: none; font-size: 1rem; line-height: 1; }
+  html.demo .acc { top: 3.6rem; }
+  html.demo .toasts { top: 6.6rem; }
+
+
+  /* classic slop, circa the first LLM landing pages: purple 135deg gradient, Segoe UI, centre everything, cards that lift */
+  html.demo { --sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; --pink: #ff6b6b; --mustard: #feca57; --bleach: #ffffff; }
+  html.demo body { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) fixed; color: #fff; line-height: 1.6; }
+  html.demo header, html.demo main { text-align: center; }
+  html.demo .hero { grid-template-columns: 1fr; grid-template-areas: "pitch" "shot" "go" "roles"; justify-items: center; row-gap: 2rem; }
+  html.demo .pitch { max-width: 48rem; }
+  html.demo h1, html.demo h2, html.demo h1 em { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: #fff; -webkit-text-fill-color: #fff; letter-spacing: 0; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+  html.demo h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); line-height: 1.2; font-weight: 700; }
+  html.demo h1 em { color: #feca57; -webkit-text-fill-color: #feca57; }
+  html.demo .lede { margin-inline: auto; font-size: 1.25rem; opacity: 0.9; }
+  html.demo h2 { font-size: 2.5rem; font-weight: 700; margin-bottom: 3rem; }
+  html.demo h2::before { display: none; }
+  html.demo h2::after { content: ""; display: block; width: 80px; height: 4px; margin: 15px auto 0; border-radius: 2px; background: linear-gradient(90deg, #ff6b6b, #feca57); }
+  
+  html.demo .crash .crash-h { margin: 0 0 0.4rem; font-size: 2rem; font-weight: 800; text-shadow: none; letter-spacing: -0.025em; }
+  html.demo .crash { text-align: left; }
+  html.demo .toast { background: #fff5f5; color: #742a2a; border: 1px solid #feb2b2; border-left: 4px solid #e53e3e; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.15); }
+  html.demo .toast b { color: #c53030; }
+  html.demo .shot { width: min(22rem, 100%); }
+  html.demo .shot img { aspect-ratio: 1; border: 5px solid #fff; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+  html.demo .room img, html.demo .pod img { border: 0; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+  html.demo .go { justify-content: center; }
+  html.demo .cta, html.demo .cta:visited { background: #ff6b6b; color: #fff; border-radius: 50px; padding: 15px 30px; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; box-shadow: 0 5px 15px rgba(0,0,0,0.2); transition: all 0.3s ease; }
+  html.demo .cta:hover { background: #ff5252; transform: translateY(-3px); box-shadow: 0 8px 25px rgba(0,0,0,0.3); }
+  html.demo .go a:not(.cta) { color: #fff; }
+  html.demo .go a:not(.cta) .px { color: #feca57; }
+  html.demo .roles { justify-content: center; color: #feca57; }
+  html.demo .badge { background: rgba(255,255,255,0.2); border: 0; color: #fff; }
+  html.demo .badge b { background: #ff6b6b; }
+  html.demo .metrics li { background: rgba(255,255,255,0.15); border: 0; border-radius: 15px; color: #fff; }
+  html.demo .metrics b { color: #feca57; font-size: 2rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
+  html.demo .lead li, html.demo .offers > div { background: #fff; color: #333; border: 0; border-radius: 15px; padding: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); backdrop-filter: none; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+  html.demo .lead li:hover, html.demo .offers > div:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(0,0,0,0.2); }
+  html.demo .lead h3 { color: #667eea; font-size: 1.4rem; }
+  html.demo .offers { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.5rem; max-width: none; }
+  html.demo .offers > div { display: block; text-align: center; }
+  html.demo .offers dt { display: block; color: #667eea; font-size: 1.4rem; margin-bottom: 0.75rem; }
+  html.demo .offers dt small { padding: 0; color: #ff6b6b; font-size: 0.95rem; }
+  html.demo .offers dt .px { display: none; }
+  html.demo .intro, html.demo .touch p { margin-inline: auto; }
+  html.demo .list.cols { columns: 1; margin-inline: auto; }
+  html.demo .proof { grid-template-columns: 1fr; justify-items: center; }
+  html.demo .pod { grid-template-columns: 1fr; justify-items: center; margin-inline: auto; }
+  html.demo .pod img { width: 14rem; }
+  html.demo .actions { justify-content: center; }
+  html.demo .alt, html.demo .pick, html.demo .soc { border-radius: 50px; border: 2px solid #fff; background: transparent; color: #fff; }
+  html.demo .marquee { border: 0; background: rgba(255,255,255,0.1); }
+  html.demo a { color: #fff; }
+  html.demo .rule { height: 0; }
+  html.demo .hem { background: #2d3748; color: #a0aec0; }
+  html.demo .hem a { color: #a0aec0; }
+  html.demo .acc { background: #fff; color: #333; border: 0; box-shadow: 0 5px 15px rgba(0,0,0,0.2); backdrop-filter: none; }
+  html.demo .acc b { color: #48bb78; }
+  html.demo .acc.bad b { color: #e53e3e; }
+  html.demo .bot { background: #fff; color: #333; border: 0; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); padding: 0 0 1rem; overflow: hidden; }
+  html.demo .bot strong { margin: 0 0 0.75rem; padding: 0.75rem 1rem; color: #fff; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+  html.demo .bot .said { display: block; padding: 0 1rem; }
+  html.demo .cookie { background: #fff; color: #333; border-radius: 15px; }
+  html.demo .cookie button, html.demo .announce { background: #ff6b6b; }
+  html.demo .announce { background: linear-gradient(90deg, #ff6b6b, #feca57); color: #2d3748; font-weight: 700; }
+  @media (prefers-reduced-motion: no-preference) {
+    html.demo main section, html.demo .pitch { animation: fadeInUp 0.8s ease both; }
+  }
+  @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 700px) {
+    html.demo h2 { font-size: 2rem; }
+    html.demo .hero { grid-template-areas: "pitch" "go" "shot" "roles"; }
+    html.demo .go { align-items: center; }
+  }
+
+
+  /* the purple: Tailwind violet on everything, glow, blobs, social proof nobody asked for */
+  html.demo { --pink: #a855f7; --mustard: #f0abfc; }
+  html.demo body { background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 45%, #a855f7 75%, #d946ef 100%) fixed; }
+  html.demo ::selection { background: #a855f7; color: #fff; }
+  html.demo h1 { text-shadow: 0 0 40px rgba(216, 180, 254, 0.9), 0 0 80px rgba(168, 85, 247, 0.7), 2px 2px 4px rgba(0,0,0,0.3); }
+  html.demo h1 em { color: #f0abfc; -webkit-text-fill-color: #f0abfc; }
+  html.demo h2::after { background: linear-gradient(90deg, #8b5cf6, #ec4899); }
+  html.demo .cta, html.demo .cta:visited { background: linear-gradient(90deg, #8b5cf6, #ec4899); box-shadow: 0 10px 30px -5px rgba(168, 85, 247, 0.8); }
+  html.demo .cta:hover { background: linear-gradient(90deg, #7c3aed, #db2777); box-shadow: 0 15px 40px -5px rgba(168, 85, 247, 1); }
+  html.demo .badge b, html.demo .cookie button { background: linear-gradient(90deg, #8b5cf6, #ec4899); }
+  html.demo .announce { background: linear-gradient(90deg, #7c3aed, #c026d3, #db2777); color: #fff; }
+  html.demo .lead h3, html.demo .offers dt { color: #7c3aed; }
+  html.demo .offers dt small { color: #db2777; }
+  html.demo .lead li, html.demo .offers > div { box-shadow: 0 10px 40px -10px rgba(139, 92, 246, 0.6); }
+  html.demo .lead li:hover, html.demo .offers > div:hover { box-shadow: 0 20px 50px -10px rgba(168, 85, 247, 0.9); }
+  html.demo .metrics b, html.demo .roles, html.demo .go a:not(.cta) .px { color: #f0abfc; }
+  html.demo .shot img { border-color: #e9d5ff; box-shadow: 0 0 60px rgba(168, 85, 247, 0.8); }
+  html.demo .bot strong { background: linear-gradient(90deg, #8b5cf6, #ec4899); }
+  html.demo .acc b { color: #8b5cf6; }
+  html.demo .hem { background: #1e1b4b; color: #c4b5fd; }
+  html.demo .hem a { color: #c4b5fd; }
+  html.demo h2, html.demo h1 em { background: linear-gradient(90deg, #ffffff, #f5d0fe 40%, #c4b5fd); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; text-shadow: none; filter: drop-shadow(0 0 18px rgba(216, 180, 254, 0.6)); }
+  html.demo .lead h3, html.demo .offers dt b, html.demo .testis figcaption { background: linear-gradient(90deg, #7c3aed, #db2777); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  html.demo .lead li, html.demo .offers > div, html.demo .testis figure { border: 0; border-top: 5px solid transparent; background: linear-gradient(#fff, #fff) padding-box, linear-gradient(90deg, #8b5cf6, #d946ef, #ec4899) border-box; }
+  html.demo .marquee { background: linear-gradient(90deg, rgba(139,92,246,0.35), rgba(236,72,153,0.35)); }
+  html.demo .blobs { display: block; position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+  .blobs i { position: absolute; width: 34rem; height: 34rem; border-radius: 50%; filter: blur(80px); opacity: 0.55; }
+  .blobs i:nth-child(1) { background: #c084fc; top: -8rem; left: -8rem; }
+  .blobs i:nth-child(2) { background: #f472b6; top: 30%; right: -10rem; }
+  .blobs i:nth-child(3) { background: #818cf8; bottom: -10rem; left: 30%; }
+  @media (prefers-reduced-motion: no-preference) {
+    .blobs i { animation: blob 9s ease-in-out infinite alternate; }
+    .blobs i:nth-child(2) { animation-delay: -3s; } .blobs i:nth-child(3) { animation-delay: -6s; }
+  }
+  @keyframes blob { to { transform: translate(6rem, 4rem) scale(1.25); } }
+  html.demo .powered { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin: 1.5rem 0 0; font: 600 0.85rem/1 var(--sans); color: #ede9fe; }
+  .powered span { padding: 0.45rem 0.8rem; border-radius: 999px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); }
+  html.demo .stars { display: flex; flex-basis: 100%; justify-content: center; align-items: center; gap: 0.75rem; margin: 0.5rem 0 0; font: 600 0.95rem/1.2 var(--sans); color: #f5f3ff; }
+  .stars .faces { font-size: 1.35rem; letter-spacing: -0.35em; padding-right: 0.35em; }
+  html.demo .say { max-width: none; }
+  .testis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; text-align: center; }
+  .testis figure { margin: 0; padding: 30px; border-radius: 15px; background: #fff; color: #333; box-shadow: 0 10px 40px -10px rgba(139, 92, 246, 0.6); font: 400 1.05rem/1.6 var(--sans); }
+  .testis blockquote { margin: 0.5rem 0 1rem; font-style: italic; }
+  .testis figcaption { font-weight: 700; color: #7c3aed; font-size: 0.95rem; }
+  .testis figcaption small { display: block; font-weight: 400; color: #718096; }
+  @media (max-width: 700px) { .testis { grid-template-columns: 1fr; } .blobs i { width: 20rem; height: 20rem; } }
+
+  /* the switch: a glossy circle opens the demo; the real page knits itself back, row by row */
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+  html[data-vt="in"]::view-transition-new(root) { animation: vt-in 800ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+  html[data-vt="out"]::view-transition-new(root) { animation: vt-knit 1200ms steps(18, end) both; }
+  @keyframes vt-in { from { clip-path: circle(0 at var(--vx, 3rem) var(--vy, 95%)); } to { clip-path: circle(150vmax at var(--vx, 3rem) var(--vy, 95%)); } }
+  @keyframes vt-knit { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+
+  @media (max-width: 700px) {
+    .hem { padding-bottom: 5.5rem; }
+    html.demo .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    html.demo .bot { display: none; }
+    html.demo .cookie { bottom: 4.5rem; font-size: 0.88rem; }
+    html.demo .announce { font-size: 0.82rem; }
+    .mode { font-size: 0.85rem; box-shadow: 4px 4px 0 var(--pink); }
+    .mode .seg { padding: 0.65rem 0.7rem; }
+    html.demo .acc { top: auto; bottom: max(1rem, env(safe-area-inset-bottom)); right: auto; left: 1rem; padding: 0.6rem 0.8rem; font-size: 0.85rem; }
+    html.demo .toasts { top: 0.75rem; right: 0.75rem; left: 0.75rem; width: auto; }
+    .toast { font-size: 0.85rem; padding: 0.65rem 0.85rem; }
+    .crash { grid-template-columns: 1fr; padding: 1.1rem; bottom: 0.75rem; width: calc(100vw - 1.5rem); box-shadow: 6px 6px 0 #f66274; border-width: 3px; }
+    .crash img { width: 64px; margin-bottom: 0.5rem; }
+    .crash pre { font-size: 0.72rem; padding: 0.75rem; margin-bottom: 1rem; }
+    .crash .crash-h { font-size: 1.6rem; }
+    .crash .back { width: 100%; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://almogbaku.com/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Almog Baku",
+    "alternateName": "AlmogBaku",
+    "url": "https://almogbaku.com/",
+    "image": "https://almogbaku.com/assets/stage.webp",
+    "jobTitle": "AI engineering leader and fractional CTO",
+    "description": "Everyone has an AI demo. I lead the teams that ship. Founder of GenAI Israel, author of The LLM Triangle Principle.",
+    "award": "AWS Superstar for AI",
+    "knowsAbout": [
+      "AI agents",
+      "LLM applications",
+      "LLM evaluation",
+      "AI SDLC",
+      "AI infrastructure",
+      "Kubernetes"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/almogbaku/",
+      "https://github.com/AlmogBaku",
+      "https://x.com/AlmogBaku",
+      "https://medium.com/@AlmogBaku",
+      "https://sessionize.com/AlmogBaku/",
+      "https://ai.engineer/speakers/almog-baku"
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<div class="blobs slop" aria-hidden="true"><i></i><i></i><i></i></div>
+<a class="announce slop" href="#work">🎉 We just raised $400M at a $9B valuation (pre-product). Read more →</a>
+
+<div class="rule"></div>
+<div class="meander knit"></div>
+<div class="rule"></div>
+
+<header class="wrap">
+  <div class="bar">
+    <div class="name"><button class="smash" type="button" data-plate aria-label="Smash a plate" title="Go on, tap the mustache"><img src="assets/logo-bleach.png" alt="" width="76" height="70"></button><a href="#top">Almog Baku</a></div>
+    <nav aria-label="Sections">
+      <a href="#lead">What I lead</a>
+      <a href="#proof">Talks</a>
+      <a href="#podcast">Podcast</a>
+      <a href="#oss">Open source</a>
+      <a href="#office-hours">Office hours</a>
+    </nav>
+    <a class="cta navcta" href="#work">Work with me</a>
+  </div>
+  <div class="hero" id="top">
+    <div class="pitch">
+      <span class="badge slop"><b>New</b> Introducing Almog 2.0, now with agents ✨</span>
+      <h1><span class="h1a">Everyone has an AI <button class="demo-word" type="button" title="Try the demo version">demo</button>.</span> <span class="h1b">I lead the <span class="nw">teams that <em>ship.</em></span></span></h1>
+      <p class="lede">Hi, I'm Almog – a hands-on AI engineering expert, doing AI for almost a decade – since long before LLMs – with dozens of LLM apps and agents deployed to production.</p>
+      <ul class="metrics slop" aria-hidden="true"><li><b>10M+</b>agents deployed</li><li><b>99.9%</b>uptime (of the slides)</li><li><b>0</b>hallucinations, allegedly</li><li><b>∞x</b>ROI</li></ul>
+      <p class="powered slop" aria-hidden="true"><span>Powered by GPT-4</span><span>Claude</span><span>Gemini</span><span>Llama</span><span>Blockchain</span><span>Vibes</span></p>
+    </div>
+    <figure class="shot">
+      <img data-plate src="assets/stage.webp" srcset="assets/stage-480.webp 480w, assets/stage.webp 960w" sizes="(max-width: 700px) 21rem, (max-width: 980px) 17rem, 25rem" fetchpriority="high" decoding="async" alt="Almog Baku on stage, pointing at the audience mid-talk" width="960" height="1200">
+    </figure>
+    <div class="go">
+      <a class="cta" href="#work">Work with me</a>
+      <a href="#podcast"><svg class="px" viewBox="0 0 16 16" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h4v1h-4zM5 1h6v1h-6zM5 2h6v1h-6zM5 3h6v1h-6zM5 4h6v1h-6zM2 5h2v1h-2zM5 5h6v1h-6zM12 5h2v1h-2zM2 6h2v1h-2zM5 6h6v1h-6zM12 6h2v1h-2zM2 7h2v1h-2zM5 7h6v1h-6zM12 7h2v1h-2zM2 8h2v1h-2zM6 8h4v1h-4zM12 8h2v1h-2zM3 9h2v1h-2zM11 9h2v1h-2zM4 10h8v1h-8zM7 11h2v1h-2zM7 12h2v1h-2zM7 13h2v1h-2zM4 14h8v1h-8zM4 15h8v1h-8z"/></svg><span>My podcast</span></a>
+      <a href="https://llm.org.il"><svg class="px" viewBox="0 0 16 16" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 1h4v1h-4zM5 2h6v1h-6zM1 3h2v1h-2zM5 3h6v1h-6zM13 3h2v1h-2zM0 4h4v1h-4zM5 4h6v1h-6zM12 4h4v1h-4zM0 5h4v1h-4zM6 5h4v1h-4zM12 5h4v1h-4zM1 6h2v1h-2zM13 6h2v1h-2zM5 7h6v1h-6zM1 8h2v1h-2zM4 8h8v1h-8zM13 8h2v1h-2zM0 9h16v1h-16zM0 10h4v1h-4zM5 10h6v1h-6zM12 10h4v1h-4zM0 11h4v1h-4zM5 11h6v1h-6zM12 11h4v1h-4zM0 12h4v1h-4zM5 12h6v1h-6zM12 12h4v1h-4z"/></svg><span>Join the community</span></a>
+      <a href="https://cal.com/almogbaku/office-hours"><svg class="px" viewBox="0 0 16 16" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 1h2v1h-2zM11 1h2v1h-2zM3 2h2v1h-2zM11 2h2v1h-2zM0 3h16v1h-16zM0 4h16v1h-16zM0 5h16v1h-16zM0 6h2v1h-2zM14 6h2v1h-2zM0 7h2v1h-2zM3 7h2v1h-2zM7 7h2v1h-2zM11 7h2v1h-2zM14 7h2v1h-2zM0 8h2v1h-2zM3 8h2v1h-2zM7 8h2v1h-2zM11 8h2v1h-2zM14 8h2v1h-2zM0 9h2v1h-2zM14 9h2v1h-2zM0 10h2v1h-2zM3 10h2v1h-2zM7 10h2v1h-2zM11 10h2v1h-2zM14 10h2v1h-2zM0 11h2v1h-2zM3 11h2v1h-2zM7 11h2v1h-2zM11 11h2v1h-2zM14 11h2v1h-2zM0 12h2v1h-2zM14 12h2v1h-2zM0 13h16v1h-16zM0 14h16v1h-16z"/></svg><span>Book an office hour</span></a>
+      <p class="stars slop" aria-hidden="true"><span class="faces">👩‍💼👨‍💻👩‍🔬🧑‍🚀</span><span>⭐⭐⭐⭐⭐ 4.9/5 · Loved by 10,000+ teams</span></p>
+    </div>
+    <ul class="roles">
+        <li>Author, The LLM Triangle Principle</li>
+        <li>Founder, GenAI Israel</li>
+        <li>Serial founder</li>
+        <li>AWS Superstar for AI</li>
+      </ul>
+
+  </div>
+</header>
+
+<div class="scene knit" data-plate role="img" aria-label="A knitted band of pixel mustaches in mustard, pink and white"></div>
+<div class="rule" style="height: 12px"></div>
+
+<main class="wrap">
+
+  <div class="say">
+    <p>I build agents that run in production, and I write and talk about it <em>bluntly</em>. Mostly about what broke, and what it took to make it stop breaking.</p>
+    <p class="scars">I've contributed to Kubernetes since 2016. That's where I got my distributed-systems scars, and I bring them to every AI system I build.</p>
+  </div>
+
+  <section id="lead" aria-labelledby="lead-h">
+    <h2 id="lead-h">What I lead</h2>
+    <ul class="lead">
+      <li><svg class="px" viewBox="0 0 16 16" width="32" height="32" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 1h4v1h-4zM13 1h2v1h-2zM4 2h8v1h-8zM13 2h2v1h-2zM3 3h3v1h-3zM10 3h5v1h-5zM2 4h2v1h-2zM11 4h4v1h-4zM2 5h2v1h-2zM9 5h6v1h-6zM1 6h2v1h-2zM1 7h2v1h-2zM13 8h2v1h-2zM13 9h2v1h-2zM1 10h6v1h-6zM12 10h2v1h-2zM1 11h4v1h-4zM12 11h2v1h-2zM1 12h5v1h-5zM10 12h3v1h-3zM1 13h2v1h-2zM4 13h8v1h-8zM1 14h2v1h-2zM6 14h4v1h-4z"/></svg><h3>AI SDLC</h3><p>How your team builds with AI, from the first experiment to production. I care most about evals and feedback loops, because that's where it usually breaks.</p></li>
+      <li><svg class="px" viewBox="0 0 16 16" width="32" height="32" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M5 1h6v1h-6zM5 2h6v1h-6zM5 3h6v1h-6zM5 4h6v1h-6zM7 5h2v1h-2zM7 6h2v1h-2zM2 7h12v1h-12zM2 8h2v1h-2zM12 8h2v1h-2zM2 9h2v1h-2zM12 9h2v1h-2zM0 10h6v1h-6zM10 10h6v1h-6zM0 11h6v1h-6zM10 11h6v1h-6zM0 12h6v1h-6zM10 12h6v1h-6zM0 13h6v1h-6zM10 13h6v1h-6z"/></svg><h3>Architecture</h3><p>LLM apps and agents that hold up once real users and real load hit them.</p></li>
+      <li><svg class="px" viewBox="0 0 16 16" width="32" height="32" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 1h16v1h-16zM0 2h2v1h-2zM4 2h4v1h-4zM9 2h1v1h-1zM11 2h1v1h-1zM13 2h3v1h-3zM0 3h16v1h-16zM0 5h16v1h-16zM0 6h2v1h-2zM4 6h4v1h-4zM9 6h1v1h-1zM11 6h1v1h-1zM13 6h3v1h-3zM0 7h16v1h-16zM0 9h16v1h-16zM0 10h2v1h-2zM4 10h4v1h-4zM9 10h1v1h-1zM11 10h1v1h-1zM13 10h3v1h-3zM0 11h16v1h-16zM6 13h4v1h-4zM3 14h10v1h-10z"/></svg><h3>AI infrastructure</h3><p>The plumbing under the models. I keep it fast, cheap, and easy to look into when something goes wrong.</p></li>
+      <li><svg class="px" viewBox="0 0 16 16" width="32" height="32" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 1h4v1h-4zM5 2h6v1h-6zM1 3h2v1h-2zM5 3h6v1h-6zM13 3h2v1h-2zM0 4h4v1h-4zM5 4h6v1h-6zM12 4h4v1h-4zM0 5h4v1h-4zM6 5h4v1h-4zM12 5h4v1h-4zM1 6h2v1h-2zM13 6h2v1h-2zM5 7h6v1h-6zM1 8h2v1h-2zM4 8h8v1h-8zM13 8h2v1h-2zM0 9h16v1h-16zM0 10h4v1h-4zM5 10h6v1h-6zM12 10h4v1h-4zM0 11h4v1h-4zM5 11h6v1h-6zM12 11h4v1h-4zM0 12h4v1h-4zM5 12h6v1h-6zM12 12h4v1h-4z"/></svg><h3>Teams</h3><p>I lead as a fractional CTO, and I run hands-on workshops so your team can build it themselves.</p></li>
+      <li><svg class="px" viewBox="0 0 16 16" width="32" height="32" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 1h4v1h-4zM0 2h4v1h-4zM5 2h11v1h-11zM0 3h4v1h-4zM5 3h11v1h-11zM0 4h4v1h-4zM0 6h4v1h-4zM0 7h4v1h-4zM5 7h11v1h-11zM0 8h4v1h-4zM5 8h11v1h-11zM0 9h4v1h-4zM0 11h4v1h-4zM0 12h1v1h-1zM3 12h1v1h-1zM5 12h11v1h-11zM0 13h1v1h-1zM3 13h1v1h-1zM5 13h11v1h-11zM0 14h4v1h-4z"/></svg><h3>Processes</h3><p>The agents, tools and methodologies an organization needs, shaped to fit its existing DNA.</p></li>
+      <li><svg class="px" viewBox="0 0 16 16" width="32" height="32" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h4v1h-4zM3 1h10v1h-10zM0 2h16v1h-16zM0 3h8v1h-8zM14 3h2v1h-2zM0 4h8v1h-8zM14 4h2v1h-2zM0 5h8v1h-8zM14 5h2v1h-2zM0 6h8v1h-8zM14 6h2v1h-2zM0 7h8v1h-8zM14 7h2v1h-2zM1 8h7v1h-7zM13 8h2v1h-2zM1 9h7v1h-7zM13 9h2v1h-2zM2 10h6v1h-6zM12 10h2v1h-2zM3 11h5v1h-5zM11 11h2v1h-2zM4 12h4v1h-4zM10 12h2v1h-2zM5 13h6v1h-6zM6 14h4v1h-4zM7 15h2v1h-2z"/></svg><h3>Cyber + AI</h3><p>AI that's secure, and security that's (artificially) intelligent. I did years in cyber with Cyren, Avalor, Miggo, Backline, Shift, Guardz, and more.</p></li>
+    </ul>
+    <figure class="room">
+      <img src="assets/meetup.webp" srcset="assets/meetup-800.webp 800w, assets/meetup.webp 1400w" sizes="(max-width: 72rem) 100vw, 72rem" decoding="async" alt="Almog Baku with a microphone and one arm raised, in front of a full room at a GenAI Israel meetup" width="1400" height="700" loading="lazy">
+      <figcaption><strong>I founded GenAI Israel</strong>, Israel's largest community of AI builders. 9,000+ members. <a href="https://llm.org.il">Join the community</a></figcaption>
+    </figure>
+  </section>
+
+  <section id="where" aria-labelledby="where-h">
+    <div class="wrap"><h2 id="where-h">Worked with, advised, partnered with</h2></div>
+    <div class="marquee">
+      <ul>
+        <li><img src="assets/logos/lemonade.svg" alt="Lemonade" width="166" height="38" loading="lazy" style="height:38px"></li>
+        <li><img src="assets/logos/cyren.png" alt="Cyren" width="176" height="35" loading="lazy" style="height:35px"></li>
+        <li><img src="assets/logos/leumi.png" alt="Bank Leumi" width="55" height="54" loading="lazy" style="height:54px"></li>
+        <li><img src="assets/logos/aws.svg" alt="AWS" width="77" height="46" loading="lazy" style="height:46px"></li>
+        <li><img src="assets/logos/avalor.png" alt="Avalor" width="170" height="37" loading="lazy" style="height:37px"></li>
+        <li><img src="assets/logos/backline.svg" alt="Backline" width="177" height="35" loading="lazy" style="height:35px"></li>
+        <li><img src="assets/logos/blink.svg" alt="Blink" width="171" height="37" loading="lazy" style="height:37px"></li>
+        <li><img src="assets/logos/miggo.svg" alt="Miggo" width="170" height="37" loading="lazy" style="height:37px"></li>
+        <li><img src="assets/logos/guardz.svg" alt="Guardz" width="181" height="34" loading="lazy" style="height:34px"></li>
+        <li><img src="assets/logos/shift.svg" alt="Shift Security" width="124" height="51" loading="lazy" style="height:51px"></li>
+        <li><img src="assets/logos/radiant.svg" alt="Radiant Security" width="219" height="28" loading="lazy" style="height:28px"></li>
+        <li><img src="assets/logos/lumigo.svg" alt="Lumigo" width="169" height="37" loading="lazy" style="height:37px"></li>
+        <li><img src="assets/logos/kelet.svg" alt="Kelet" width="144" height="43" loading="lazy" style="height:43px"></li>
+        <li><img src="assets/logos/tailormed.svg" alt="TailorMed" width="217" height="29" loading="lazy" style="height:29px"></li>
+        <li><img src="assets/logos/natun.png" alt="Natun.ai" width="181" height="34" loading="lazy" style="height:34px"></li>
+        <li><img src="assets/logos/uplifted.svg" alt="Uplifted" width="163" height="38" loading="lazy" style="height:38px"></li>
+        <li><img class="color" src="assets/logos/proceed.svg" alt="Proceed" width="166" height="37" loading="lazy" style="height:37px"></li>
+        <li><img src="assets/logos/rimoto.png" alt="Rimoto" width="161" height="39" loading="lazy" style="height:39px"></li>
+      </ul>
+      <ul aria-hidden="true">
+        <li><img src="assets/logos/lemonade.svg" alt="" width="166" height="38" loading="lazy" style="height:38px"></li>
+        <li><img src="assets/logos/cyren.png" alt="" width="176" height="35" loading="lazy" style="height:35px"></li>
+        <li><img src="assets/logos/leumi.png" alt="" width="55" height="54" loading="lazy" style="height:54px"></li>
+        <li><img src="assets/logos/aws.svg" alt="" width="77" height="46" loading="lazy" style="height:46px"></li>
+        <li><img src="assets/logos/avalor.png" alt="" width="170" height="37" loading="lazy" style="height:37px"></li>
+        <li><img src="assets/logos/backline.svg" alt="" width="177" height="35" loading="lazy" style="height:35px"></li>
+        <li><img src="assets/logos/blink.svg" alt="" width="171" height="37" loading="lazy" style="height:37px"></li>
+        <li><img src="assets/logos/miggo.svg" alt="" width="170" height="37" loading="lazy" style="height:37px"></li>
+        <li><img src="assets/logos/guardz.svg" alt="" width="181" height="34" loading="lazy" style="height:34px"></li>
+        <li><img src="assets/logos/shift.svg" alt="" width="124" height="51" loading="lazy" style="height:51px"></li>
+        <li><img src="assets/logos/radiant.svg" alt="" width="219" height="28" loading="lazy" style="height:28px"></li>
+        <li><img src="assets/logos/lumigo.svg" alt="" width="169" height="37" loading="lazy" style="height:37px"></li>
+        <li><img src="assets/logos/kelet.svg" alt="" width="144" height="43" loading="lazy" style="height:43px"></li>
+        <li><img src="assets/logos/tailormed.svg" alt="" width="217" height="29" loading="lazy" style="height:29px"></li>
+        <li><img src="assets/logos/natun.png" alt="" width="181" height="34" loading="lazy" style="height:34px"></li>
+        <li><img src="assets/logos/uplifted.svg" alt="" width="163" height="38" loading="lazy" style="height:38px"></li>
+        <li><img class="color" src="assets/logos/proceed.svg" alt="" width="166" height="37" loading="lazy" style="height:37px"></li>
+        <li><img src="assets/logos/rimoto.png" alt="" width="161" height="39" loading="lazy" style="height:39px"></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="proof" aria-labelledby="proof-h">
+    <h2 id="proof-h">On stage and in print</h2>
+    <div class="proof">
+      <div>
+        <h3>Talks</h3>
+        <ul class="list">
+          <li><a href="https://github.com/AlmogBaku/visual-plan">FML. My Plan Slopped to 10 Pages: Visual Plans to the Rescue</a><span>Geektime Evolve to AI, Nov 2026. 1,000+ developers in the hall, people sat on the floor. Talk.</span></li>
+          <li><a href="https://www.thenewdefault.com/blog/your-first-agent-will-fail-build-for-it-">Your First Agent Will Fail. Build for It.</a><span>THENEW_DEFAULT, 2026. Video, in English.</span></li>
+          <li><a href="https://www.youtube.com/watch?v=pxeWtRgIbd0">Feedback Is All You Need: How to Build Agents That Learn on the Job</a><span>AI Dev TLV ’25. Talk, in English.</span></li>
+          <li><a href="https://www.youtube.com/watch?v=ro5HkZvzfiQ">The LLM Triangle: Engineering Principles for Robust AI Applications</a><span>AI Engineer Summit, online track. Talk, in English.</span></li>
+          <li><a href="https://home.mlops.community/public/videos/how-to-build-llm-native-apps-with-the-magic-triangle-blueprint">How to Build LLM-native Apps with The LLM Triangle Blueprint</a><span>AI In Production Conference. Talk, in English.</span></li>
+        </ul>
+        <details class="more">
+          <summary>Six more talks and podcasts</summary>
+          <ul class="list">
+            <li><a href="https://youtu.be/84XEIQjTH3A?si=XgKn40azvpZHfRu6">The LLM Triangle: Engineering Principles for Robust AI Applications</a><span>AI Dev TLV ’24. Talk, in Hebrew.</span></li>
+            <li><a href="https://open.spotify.com/episode/6msIT1pr4rCCYi1vnsXCtw?si=90bOkfTuSMKIkU_RYV7UwQ">LLM Applications Developer Guide</a><span>LangTalk, episode 35. Podcast, in Hebrew.</span></li>
+            <li><a href="https://www.podbean.com/ew/pb-a2gr4-1984c3c">Are Evals a Scam? Feedback Is All You Need</a><span>ExplAInable Podcast. Podcast, in Hebrew.</span></li>
+            <li><a href="https://www.osimhistoria.com/software/ep165-llm">From a PoC to a Product: The Hidden Challenges of Deploying LLM Applications</a><span>Making Software (Osim Tochna), episode 165. Podcast, in Hebrew.</span></li>
+            <li><a href="https://open.spotify.com/episode/5j9513kijaRxJ30ixcFpTE">Is Data Science a Dying Job?</a><span>The MLOps Podcast. Podcast, in English.</span></li>
+            <li><a href="https://creators.spotify.com/pod/show/ai-infra-stories/">AI Infra Stories</a><span>Podcast I hosted with world-class AI infrastructure experts, in English.</span></li>
+          </ul>
+        </details>
+      </div>
+      <div>
+        <h3>Writing</h3>
+        <ul class="list">
+          <li><a href="https://towardsdatascience.com/the-llm-triangle-principles-to-architect-reliable-ai-apps-d3753dd8542e">The LLM Triangle Principle</a><span>Software design principles for reliable, high-performing LLM apps – a framework for bridging the gap between a slick demo and production-grade performance. Towards Data Science.</span></li>
+          <li><a href="https://temporal.io/blog/we-built-a-durable-agent-debugs-durable-agents">How Kelet AI Built a Durable Agent That Debugs Durable Agents</a><span>Guest post on the Temporal blog, 2026.</span></li>
+          <li><a href="https://medium.com/@AlmogBaku/building-llm-apps-a-clear-step-by-step-guide-1fe1e6ef60fd">Building LLM Apps: A Step-By-Step Guide</a><span>From first experiment to production. Medium.</span></li>
+          <li><a href="https://medium.com/@AlmogBaku/8-practical-prompt-engineering-tips-for-better-llm-apps-430eef9b0950">8 Practical Prompt Engineering Tips for Better LLM Apps</a><span>No folklore, just what worked. Medium.</span></li>
+          <li><a href="https://towardsdatascience.com/effective-ai-infrastructure-or-why-feature-store-is-not-enough-3b6b47edcd35">Effective AI Infrastructure Explained</a><span>What AI infrastructure needs to do for the ML lifecycle. Towards Data Science.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="podcast" aria-labelledby="podcast-h">
+    <h2 id="podcast-h">My podcast</h2>
+    <div class="pod">
+      <img src="assets/podcast.jpg" alt="Artificial Thoughts cover: a pixel microphone and the show's name" width="600" height="600" loading="lazy">
+      <div>
+        <h3>Artificial Thoughts</h3>
+        <p>The GenAI Israel podcast. I sit down with the builders who push AI forward, to talk about the ideas shaping what comes next and what it takes to make them real.</p>
+        <p>No hype. No news recaps. Original thinking, backed by real stories.</p>
+        <div class="actions">
+          <a class="cta" href="https://llm.org.il/podcast"><svg class="px" viewBox="0 0 16 16" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M2 1h2v1h-2zM2 2h4v1h-4zM2 3h6v1h-6zM2 4h8v1h-8zM2 5h10v1h-10zM2 6h12v1h-12zM2 7h13v1h-13zM2 8h13v1h-13zM2 9h12v1h-12zM2 10h10v1h-10zM2 11h8v1h-8zM2 12h6v1h-6zM2 13h4v1h-4zM2 14h2v1h-2z"/></svg>Listen</a>
+          <a class="alt" href="https://open.spotify.com/show/7Fp1mBqy1fEY4CHYuthWj1">Spotify</a>
+          <a class="alt" href="https://podcasts.apple.com/podcast/id6837874380">Apple Podcasts</a>
+          <a class="alt" href="https://music.amazon.com/podcasts/3a1c337d-8fce-4de7-8ed7-761ba5015993/artificial-thoughts-a-genai-israel-podcast">Amazon Music</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="oss" aria-labelledby="oss-h">
+    <h2 id="oss-h">Open source</h2>
+    <p class="intro">An active open source contributor for over 15 years: creating new tools, maintaining major projects, or just sending PRs for bugs.</p>
+    <ul class="list cols">
+      <li><a href="https://github.com/AlmogBaku/aos">aos</a><span>The batteries for your agent harness: a kit for building your own personal assistant.</span></li>
+      <li><a href="https://github.com/AlmogBaku/visual-plan">visual-plan</a><span>An agent skill: the design of one change as one interactive page. See it, answer it, lock it.</span></li>
+      <li><a href="https://github.com/AlmogBaku/debug-skill">debug-skill</a><span>Lets your coding agent debug like a human developer: breakpoints, stepping through code, evaluating expressions.</span></li>
+      <li><a href="https://github.com/AlmogBaku/ContextSaver">ContextSaver</a><span>Stops Claude Code from wasting tokens on useless work, in real time.</span></li>
+      <li><a href="https://github.com/AlmogBaku/pytest-evals">pytest-evals</a><span>A pytest plugin for running and analyzing LLM evaluation tests.</span></li>
+      <li><a href="https://github.com/raptor-ml/raptor">Raptor.ml</a><span>Creator. AI infrastructure that helps build and deploy AI to production, closing the gap between data science and engineering.</span></li>
+      <li><a href="https://github.com/AlmogBaku/openai-streaming">openai-streaming</a><span>Author. A Python library simplifying interactions with LLM streaming APIs, tool use included.</span></li>
+      <li><a href="https://kubernetes.io/">Kubernetes</a><span>Contributor since 2016, focused on cloud-native big data and Kubernetes-native architectures.</span></li>
+    </ul>
+  </section>
+
+  <section id="work" aria-labelledby="work-h">
+    <h2 id="work-h">Working with me</h2>
+    <p class="intro">Startups bring me in to move fast, enterprises to scale AI, and investors to check their AI bets. I show up as a consultant, an exec, or a builder, whatever the problem needs.</p>
+    <dl class="offers">
+      <div><dt><svg class="px" viewBox="0 0 16 16" width="28" height="28" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 2h2v1h-2zM7 2h2v1h-2zM14 2h2v1h-2zM0 3h2v1h-2zM6 3h4v1h-4zM14 3h2v1h-2zM0 4h3v1h-3zM6 4h4v1h-4zM13 4h3v1h-3zM0 5h4v1h-4zM5 5h6v1h-6zM12 5h4v1h-4zM0 6h16v1h-16zM0 7h16v1h-16zM0 8h16v1h-16zM0 9h16v1h-16zM0 11h16v1h-16zM0 12h16v1h-16z"/></svg>Fractional CTO <small>“CTO-team for hire”</small></dt><dd>I'm your CTO for AI and infra, part-time. I make the hard calls with your execs, and you don't pay for a full-timer.</dd></div>
+      <div><dt><svg class="px" viewBox="0 0 16 16" width="28" height="28" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M2 1h12v1h-12zM2 2h12v1h-12zM2 3h2v1h-2zM12 3h2v1h-2zM2 4h2v1h-2zM5 4h1v1h-1zM12 4h2v1h-2zM2 5h2v1h-2zM6 5h1v1h-1zM12 5h2v1h-2zM2 6h2v1h-2zM5 6h1v1h-1zM8 6h2v1h-2zM12 6h2v1h-2zM2 7h2v1h-2zM12 7h2v1h-2zM2 8h12v1h-12zM2 9h12v1h-12zM0 10h16v1h-16zM0 11h16v1h-16z"/></svg>Workshops</dt><dd>Hands-on workshops on AI engineering, AI SDLC and agents. We write code in the room, on your real problems.</dd></div>
+      <div><dt><svg class="px" viewBox="0 0 16 16" width="28" height="28" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M9 0h5v1h-5zM8 1h5v1h-5zM7 2h5v1h-5zM6 3h5v1h-5zM5 4h5v1h-5zM4 5h10v1h-10zM3 6h10v1h-10zM7 7h5v1h-5zM6 8h5v1h-5zM5 9h4v1h-4zM4 10h4v1h-4zM4 11h3v1h-3zM3 12h3v1h-3zM3 13h2v1h-2zM2 14h2v1h-2zM2 15h1v1h-1z"/></svg>AI transformation</dt><dd>I help you get real work out of AI agents inside your company. I design and build the agents, tools and processes with your team, so they fit how you already work instead of getting bolted on.</dd></div>
+      <div><dt><svg class="px" viewBox="0 0 16 16" width="28" height="28" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h4v1h-4zM5 1h6v1h-6zM5 2h6v1h-6zM5 3h6v1h-6zM5 4h6v1h-6zM2 5h2v1h-2zM5 5h6v1h-6zM12 5h2v1h-2zM2 6h2v1h-2zM5 6h6v1h-6zM12 6h2v1h-2zM2 7h2v1h-2zM5 7h6v1h-6zM12 7h2v1h-2zM2 8h2v1h-2zM6 8h4v1h-4zM12 8h2v1h-2zM3 9h2v1h-2zM11 9h2v1h-2zM4 10h8v1h-8zM7 11h2v1h-2zM7 12h2v1h-2zM7 13h2v1h-2zM4 14h8v1h-8zM4 15h8v1h-8z"/></svg>Technical talks</dt><dd>I speak at conferences and on panels about AI infra and LLM apps at scale. My favorite part is the war stories: what broke in production, and how we fixed it.</dd></div>
+      <div><dt><svg class="px" viewBox="0 0 16 16" width="28" height="28" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M5 0h6v1h-6zM3 1h10v1h-10zM2 2h3v1h-3zM11 2h3v1h-3zM1 3h3v1h-3zM12 3h3v1h-3zM1 4h2v1h-2zM13 4h2v1h-2zM1 5h2v1h-2zM13 5h2v1h-2zM1 6h2v1h-2zM13 6h2v1h-2zM1 7h3v1h-3zM12 7h3v1h-3zM2 8h3v1h-3zM11 8h3v1h-3zM3 9h3v1h-3zM10 9h3v1h-3zM4 10h8v1h-8zM4 11h8v1h-8zM4 13h8v1h-8zM5 15h6v1h-6z"/></svg>Strategic consulting</dt><dd>Advice on AI investment and strategy. Sometimes it's a big call, sometimes a quick sanity check, and I bring engineering, infra and leadership experience to both.</dd></div>
+    </dl>
+    <div class="actions"><a class="cta" href="mailto:almog.baku@gmail.com">Email me</a></div>
+  </section>
+
+  <section id="office-hours" class="touch" aria-labelledby="oh-h">
+    <h2 id="oh-h">Office hours</h2>
+    <p><strong>It's free, and it's for the community.</strong> Engineers, founders, investors: grab a slot, bring the problem you're stuck on, and we'll work it out together.</p>
+    <div class="actions">
+      <a class="pick" href="https://cal.com/almogbaku/office-hours"><svg class="px" viewBox="0 0 16 16" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 1h2v1h-2zM11 1h2v1h-2zM3 2h2v1h-2zM11 2h2v1h-2zM0 3h16v1h-16zM0 4h16v1h-16zM0 5h16v1h-16zM0 6h2v1h-2zM14 6h2v1h-2zM0 7h2v1h-2zM3 7h2v1h-2zM7 7h2v1h-2zM11 7h2v1h-2zM14 7h2v1h-2zM0 8h2v1h-2zM3 8h2v1h-2zM7 8h2v1h-2zM11 8h2v1h-2zM14 8h2v1h-2zM0 9h2v1h-2zM14 9h2v1h-2zM0 10h2v1h-2zM3 10h2v1h-2zM7 10h2v1h-2zM11 10h2v1h-2zM14 10h2v1h-2zM0 11h2v1h-2zM3 11h2v1h-2zM7 11h2v1h-2zM11 11h2v1h-2zM14 11h2v1h-2zM0 12h2v1h-2zM14 12h2v1h-2zM0 13h16v1h-16zM0 14h16v1h-16z"/></svg>Pick a slot</a>
+    </div>
+  </section>
+
+  <section id="contact" class="touch" aria-labelledby="contact-h">
+    <h2 id="contact-h">Get in touch</h2>
+    <p>Got a project for me, or a stage or podcast I should be on? Email me. For updates, follow me on LinkedIn or X.</p>
+    <div class="actions">
+      <a class="cta" href="mailto:almog.baku@gmail.com"><svg class="px" viewBox="0 0 16 16" width="32" height="32" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 2h16v1h-16zM0 3h3v1h-3zM13 3h3v1h-3zM0 4h2v1h-2zM3 4h2v1h-2zM11 4h2v1h-2zM14 4h2v1h-2zM0 5h2v1h-2zM5 5h2v1h-2zM9 5h2v1h-2zM14 5h2v1h-2zM0 6h2v1h-2zM7 6h2v1h-2zM14 6h2v1h-2zM0 7h2v1h-2zM14 7h2v1h-2zM0 8h2v1h-2zM14 8h2v1h-2zM0 9h2v1h-2zM14 9h2v1h-2zM0 10h2v1h-2zM14 10h2v1h-2zM0 11h2v1h-2zM14 11h2v1h-2zM0 12h16v1h-16zM0 13h16v1h-16z"/></svg>Email me</a>
+      <a href="mailto:almog.baku@gmail.com">almog.baku@gmail.com</a>
+      <a class="soc" href="https://www.linkedin.com/in/almogbaku/"><svg class="px" viewBox="0 0 16 16" width="32" height="32" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M2 0h12v1h-12zM1 1h14v1h-14zM0 2h16v1h-16zM0 3h3v1h-3zM5 3h11v1h-11zM0 4h3v1h-3zM5 4h11v1h-11zM0 5h16v1h-16zM0 6h3v1h-3zM5 6h2v1h-2zM9 6h1v1h-1zM13 6h3v1h-3zM0 7h3v1h-3zM5 7h2v1h-2zM14 7h2v1h-2zM0 8h3v1h-3zM5 8h2v1h-2zM10 8h2v1h-2zM14 8h2v1h-2zM0 9h3v1h-3zM5 9h2v1h-2zM9 9h3v1h-3zM14 9h2v1h-2zM0 10h3v1h-3zM5 10h2v1h-2zM9 10h3v1h-3zM14 10h2v1h-2zM0 11h3v1h-3zM5 11h2v1h-2zM9 11h3v1h-3zM14 11h2v1h-2zM0 12h3v1h-3zM5 12h2v1h-2zM9 12h3v1h-3zM14 12h2v1h-2zM0 13h16v1h-16zM1 14h14v1h-14zM2 15h12v1h-12z"/></svg>LinkedIn</a>
+      <a class="soc" href="https://github.com/AlmogBaku"><svg class="px" viewBox="0 0 16 16" width="32" height="32" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M5 0h6v1h-6zM3 1h10v1h-10zM2 2h12v1h-12zM1 3h3v1h-3zM6 3h4v1h-4zM12 3h3v1h-3zM1 4h3v1h-3zM12 4h3v1h-3zM0 5h3v1h-3zM13 5h3v1h-3zM0 6h3v1h-3zM13 6h3v1h-3zM0 7h3v1h-3zM13 7h3v1h-3zM0 8h3v1h-3zM13 8h3v1h-3zM0 9h4v1h-4zM12 9h4v1h-4zM0 10h5v1h-5zM11 10h5v1h-5zM1 11h6v1h-6zM9 11h6v1h-6zM1 12h2v1h-2zM5 12h2v1h-2zM9 12h6v1h-6zM2 13h3v1h-3zM9 13h5v1h-5zM3 14h4v1h-4zM9 14h4v1h-4zM5 15h2v1h-2zM9 15h2v1h-2z"/></svg>GitHub</a>
+      <a class="soc" href="https://x.com/AlmogBaku"><svg class="px" viewBox="0 0 16 16" width="32" height="32" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 1h3v1h-3zM13 1h3v1h-3zM1 2h3v1h-3zM12 2h3v1h-3zM2 3h3v1h-3zM11 3h3v1h-3zM3 4h3v1h-3zM10 4h3v1h-3zM4 5h3v1h-3zM9 5h3v1h-3zM5 6h6v1h-6zM6 7h4v1h-4zM6 8h4v1h-4zM5 9h6v1h-6zM4 10h3v1h-3zM9 10h3v1h-3zM3 11h3v1h-3zM10 11h3v1h-3zM2 12h3v1h-3zM11 12h3v1h-3zM1 13h3v1h-3zM12 13h3v1h-3zM0 14h3v1h-3zM13 14h3v1h-3z"/></svg>X</a>
+    </div>
+  </section>
+
+</main>
+
+<div class="close">
+  <div class="rule" style="height: 12px"></div>
+  <div class="scene back knit" data-plate aria-hidden="true"></div>
+  <div class="rule" style="height: 12px"></div>
+  <div class="meander knit"></div>
+  <footer class="hem">
+    <img data-plate src="assets/logo-ink.png" alt="" width="72" height="66">
+    <p>Almog Baku</p>
+    <p><a href="/llms.txt" title="The whole site as plain text, for LLMs and agents">Agent? Use this</a></p>
+  </footer>
+</div>
+
+<script>
+// The plate, from the Artificial Thoughts podcast page: click the logo or the photo and a giant pixel
+// plate drops, smashes on the floor of the window with a crash. Under reduced motion nothing happens.
+(() => {
+  const CELLS = 28, HANG_MS = 140, GRAVITY = 5200, LIFE_MS = 1700, COOL_OFF_MS = 220;
+  const WHITE = '#fdfafa', GOLD = '#dda032', PINK = '#f66274';
+  const canvas = document.createElement('canvas');
+  canvas.className = 'plate'; canvas.setAttribute('aria-hidden', 'true');
+  document.body.append(canvas);
+  const ctx = canvas.getContext('2d');
+  let falling = [], lastTap = -Infinity, times = 0, sounds;
+
+  function loadSounds() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return undefined;
+    const s = { context: new AC() };
+    const load = (url, name) => fetch(url).then((r) => r.arrayBuffer()).then((d) => s.context.decodeAudioData(d)).then((b) => { s[name] = b; }).catch(() => {});
+    load('assets/plate-crash.mp3', 'crash');
+    return s;
+  }
+  function play(name, delay = 0, volume = 0.6) {
+    const buffer = sounds && sounds[name];
+    if (!buffer) return;
+    const source = sounds.context.createBufferSource(), gain = sounds.context.createGain();
+    gain.gain.value = volume; source.buffer = buffer;
+    source.connect(gain).connect(sounds.context.destination);
+    source.start(sounds.context.currentTime + delay);
+  }
+
+  // The plate, face on: a two-colour rim, a gold line, a dotted pink ring, a pink heart.
+  function plate() {
+    const cells = [], mid = (CELLS - 1) / 2;
+    for (let row = 0; row < CELLS; row++) for (let col = 0; col < CELLS; col++) {
+      const dx = col - mid, dy = row - mid, r = Math.hypot(dx, dy);
+      if (r > CELLS / 2) continue;
+      const a = Math.atan2(dy, dx) + Math.PI;
+      const sector = Math.floor((a / (2 * Math.PI)) * 9) % 9;
+      const fill =
+        r > CELLS / 2 - 1.6 ? (Math.floor(a * 7) % 2 ? PINK : WHITE) :
+        r > CELLS / 2 - 3.4 ? WHITE :
+        r > CELLS / 2 - 4.4 ? GOLD :
+        r > CELLS / 2 - 6.6 && r <= CELLS / 2 - 5.6 ? (Math.floor(a * 5) % 2 ? PINK : WHITE) :
+        r < 1.6 ? PINK : WHITE;
+      cells.push({ col, row, fill, chunk: sector * 2 + (r > CELLS / 4 ? 1 : 0) });
+    }
+    return cells;
+  }
+
+
+  function smash() {
+    const clicked = performance.now();
+    if (clicked - lastTap < COOL_OFF_MS) return;
+    lastTap = clicked; times++;
+    if (!ctx || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    sounds = sounds || loadSounds();
+    if (sounds && sounds.context.state === 'suspended') sounds.context.resume();
+    const dpr = Math.min(devicePixelRatio || 1, 2), width = innerWidth, height = innerHeight;
+    if (falling.length === 0) { canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr); }
+    const size = Math.max(8, Math.round(Math.min(width * 0.62, 440) / CELLS));
+    const left = Math.round((width - size * CELLS) / 2), floor = height - size, shape = plate();
+    const chunkSpeed = Array.from({ length: 18 }, (_, chunk) => {
+      const angle = ((Math.floor(chunk / 2) + 0.5) / 9) * 2 * Math.PI - Math.PI, out = chunk % 2 ? 1 : 0.55;
+      return { vx: Math.cos(angle) * 620 * out + (Math.random() - 0.5) * 160, vy: -(520 + Math.random() * 520) * out - 260 };
+    });
+    let cells, top = -size * CELLS, speed = 0, impactAt = 0;
+
+    const step = (now, dt) => {
+      if (!cells) {
+        if (now - clicked < HANG_MS) top = -size * CELLS * 0.82;
+        else { speed += GRAVITY * dt; top += speed * dt; }
+        if (top + size * CELLS < height) return shape.map((c) => ({ x: left + c.col * size, y: top + c.row * size, fill: c.fill }));
+        top = height - size * CELLS; impactAt = now;
+        cells = shape.map((c) => ({ x: left + c.col * size, y: top + c.row * size, vx: chunkSpeed[c.chunk].vx, vy: chunkSpeed[c.chunk].vy, fill: c.fill }));
+        document.documentElement.classList.add('shake');
+        setTimeout(() => document.documentElement.classList.remove('shake'), 220);
+        play('crash');
+        return cells;
+      }
+      const age = now - impactAt;
+      if (age >= LIFE_MS) return undefined;
+      for (const cell of cells) {
+        cell.vy += GRAVITY * 0.62 * dt; cell.x += cell.vx * dt; cell.y += cell.vy * dt;
+        if (cell.y > floor) { cell.y = floor; cell.vy = -Math.abs(cell.vy) * (0.34 + Math.random() * 0.12); cell.vx = cell.vx * 0.6 + (Math.random() - 0.5) * 220; }
+      }
+      return age < LIFE_MS - 360 ? cells : cells.filter((_, i) => (i * 7 + Math.floor(age / 60)) % 5 > (age - (LIFE_MS - 360)) / 90);
+    };
+
+    falling.push({ step, size });
+    if (falling.length > 1) return;
+    let last = clicked;
+    const tick = (now) => {
+      const dt = Math.min(0.032, (now - last) / 1000); last = now;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      falling = falling.filter((one) => {
+        const list = one.step(now, dt);
+        if (!list) return false;
+        for (const cell of list) { ctx.fillStyle = cell.fill; ctx.fillRect(Math.round(cell.x * dpr), Math.round(cell.y * dpr), Math.ceil(one.size * dpr), Math.ceil(one.size * dpr)); }
+        return true;
+      });
+      if (falling.length > 0) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
+  window.smashPlate = smash;
+  for (const el of document.querySelectorAll('[data-plate]')) el.addEventListener('click', smash);
+  // The mustache above each heading is drawn by CSS, so the heading takes the click and checks where it landed.
+  for (const h of document.querySelectorAll('h2')) h.addEventListener('click', (e) => {
+    const box = h.getBoundingClientRect();
+    if (e.clientY - box.top < 46 && e.clientX - box.left < 140) smash();
+  });
+})();
+</script>
+<button class="mode" type="button" aria-pressed="false" title="Switch to the demo version"><span class="seg">Production</span><span class="seg"><s>Slop</s> Demo</span></button>
+<div class="bot slop" aria-hidden="true"><strong>Almog AI · online</strong><span class="said"><span class="dots">•••</span></span></div>
+<div class="cookie slop" role="dialog" aria-label="Cookies"><p>🍪 We use cookies to train our model on your cookies.</p><button type="button">Accept all</button><button type="button">Accept all</button></div>
+<div class="acc" aria-hidden="true">Accuracy <b>99.9%</b></div>
+<div class="toasts" role="status" aria-live="polite"></div>
+<div class="crash" role="alertdialog" aria-labelledby="crash-h" aria-describedby="crash-p" hidden>
+  <pre><span>$ python ship_it.py --to production</span>
+Traceback (most recent call last):
+  File "ship_it.py", line 1, in &lt;module&gt;
+    agent.run(prod=True)
+  File "agent.py", line 42, in run
+    raise WorkedInTheDemoError()
+<i>WorkedInTheDemoError: it worked in the demo</i></pre>
+  <img src="assets/logo-bleach.png" alt="" width="76" height="70">
+  <div>
+    <p class="crash-h" id="crash-h">Told you.</p>
+    <p id="crash-p">Everyone has an AI demo. This one lasted <span class="secs">twelve</span> seconds. I lead the teams that build the other kind.</p>
+    <button class="back" type="button">Back to production</button>
+  </div>
+</div>
+<script>
+// Demo mode. The switch (or the word "demo" in the headline) turns the page into the generic AI demo,
+// which then hallucinates, throws, and falls apart; "Back to production" smashes a plate and knits the real page back.
+(() => {
+  const root = document.documentElement, $ = (s) => document.querySelector(s);
+  const toggle = $('.mode'), acc = $('.acc'), toasts = $('.toasts'), crash = $('.crash');
+  const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const DEMO = {
+    '.name a': 'almog.ai ✦',
+    'h1': 'The <em>agentic</em>, AI-native platform for 10x synergy.',
+    '.lede': 'Revolutionize your workflow with autonomous AI agents that think, plan and execute, so your team doesn’t have to. 99.9% accuracy.* Zero hallucinations.**',
+    '.go .cta': 'Join the waitlist →',
+    '.say': '<div class="testis"><figure>⭐⭐⭐⭐⭐<blockquote>“I was skeptical at first. Now I’m skeptical at scale.”</blockquote><figcaption>Sarah K.<small>CEO, Acme Inc.</small></figcaption></figure><figure>⭐⭐⭐⭐⭐<blockquote>“We replaced our entire engineering team with agents. Then we hired them back.”</blockquote><figcaption>John D.<small>CTO, Initech</small></figcaption></figure><figure>⭐⭐⭐⭐⭐<blockquote>“10/10. Would synergize again.”</blockquote><figcaption>A person<small>generated by AI</small></figcaption></figure></div><p class="scars">*On the demo dataset. **We didn’t check.</p>',
+    '#lead-h': 'Revolutionary features', '#where-h': 'Trusted by industry leaders', '#proof-h': 'As seen on LinkedIn',
+    '#podcast-h': 'Thought leadership', '#oss-h': 'Our proprietary moat', '#work-h': 'Pricing',
+    '#oh-h': 'Book a demo of the demo', '#contact-h': 'Contact sales',
+    '.hem p': '© 2026 almog.ai · Made with ❤️ and 4,000 GPUs · SOC 2 Type 3 (pending)',
+    '.pod h3': 'The Synergy Pod 🎙️',
+  };
+  const LISTS = {
+    '.lead h3': ['🤖 AI-powered AI', '🧬 Agentic agents', '♾️ Infinite context window', '🚀 10x engineers (0 engineers)', '🔮 Synergy engine', '⛓️ Blockchain, just in case'],
+    '.offers dt': ['🆓 Starter <small>Free forever*</small>', '⚡ Pro <small>$49/mo, billed yearly, cancel never</small>', '🤖 Agentic <small>$4,999/mo per agent</small>', '🧠 AGI <small>Coming Q3</small>', '🏢 Enterprise <small>Let’s talk (we won’t stop)</small>'],
+    '.offers dd': ['Unlimited everything.* <br>*Up to 3 requests a month.', 'Everything in Starter, plus a second everything.', 'Agents that work while you sleep. Also while they sleep.', 'Like Pro, but it thinks it’s conscious.', 'SSO, SOC 2 Type 3 (pending), and a Slack channel with our CEO’s AI clone.'],
+    '.lead p': ['Coming Q3.', 'Coming soon.', 'Coming Q3. For real.', 'Coming soon-ish.', 'On the roadmap.', 'Pending legal review.'],
+  };
+  const MELT = {
+    '.name a': 'Almond Bakery',
+    'h1': 'The <em>agnetic</em>, AI-native platfrom for 10x synergy synergy synergy synergy synergy',
+    '.lede': 'Revolutionize your workflow with autonomous AI agents. As a large language model, I can’t revolutionize your workflow. 99.9% accuracy (source: I made it up).',
+    '.go .cta': 'Join the waitlist → → → →',
+    '#lead-h': 'Revolutionary featurs',
+  };
+  const TOASTS = [
+    '<b>429</b> Too Many Requests. Please upgrade to Enterprise.',
+    '<b>Context window exceeded.</b> (It was the logo.)',
+    '<b>Agent dropped the production database.</b> Retrying… attempt 2 of ∞',
+    '<b>Evals: 1/1 passed.</b> We had one.',
+    '<b>Your free trial has ended.</b> It started 6 seconds ago.',
+  ];
+  const BOT = ['👋 Hi! I’m Almog AI. How can I 10x your synergy today?',
+    'I apologize for the confusion. Almond Bakery is a bakery in Tel Aviv. Would you like a croissant? 🥐'];
+  const bot = $('.bot'), said = bot.querySelector('.said'), cookie = $('.cookie');
+  let started = 0, lastSpark = 0;
+  function spark(e) {
+    if (!on || still() || e.pointerType !== 'mouse') return;
+    const now = performance.now(); if (now - lastSpark < 45) return; lastSpark = now;
+    const s = document.createElement('span'); s.className = 'sparkle'; s.textContent = Math.random() < 0.7 ? '✨' : '🚀';
+    s.style.left = e.clientX + 'px'; s.style.top = e.clientY + 'px'; document.body.append(s);
+    s.animate([{ transform: 'translate(-50%, -50%) scale(1)', opacity: 1 }, { transform: `translate(${Math.random() * 60 - 80}%, ${-120 - Math.random() * 120}%) scale(0.4) rotate(${Math.random() * 90}deg)`, opacity: 0 }],
+      { duration: 900, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' }).onfinish = () => s.remove();
+  }
+  addEventListener('pointermove', spark, { passive: true });
+  cookie.addEventListener('click', (e) => { if (!e.target.closest('button')) return; cookie.hidden = true;
+    const t = document.createElement('div'); t.className = 'toast'; t.innerHTML = '<b>Thanks!</b> Your cookies are now training data.'; toasts.append(t); });
+  const saved = new Map(); let timers = [], falls = [], on = false;
+
+  function set(el, html) { if (!el) return; if (!saved.has(el)) saved.set(el, el.innerHTML); el.innerHTML = html; }
+  function apply(map) { for (const [sel, html] of Object.entries(map)) set($(sel), html); }
+  function restore() { for (const [el, html] of saved) el.innerHTML = html; saved.clear(); }
+  const later = (ms, fn) => timers.push(setTimeout(fn, ms));
+
+  function meltdown() {
+    const reduce = still();
+    let a = 99.9;
+    started = performance.now(); said.innerHTML = '<span class="dots">•••</span>'; bot.hidden = false; cookie.hidden = false;
+    later(1600, () => { said.textContent = BOT[0]; });
+    later(4600, () => { const t = setInterval(() => {
+      a = Math.max(3.1, a - (4 + Math.random() * 9));
+      acc.querySelector('b').textContent = a.toFixed(1) + '%';
+      acc.classList.toggle('bad', a < 60);
+      if (a <= 3.1) clearInterval(t);
+    }, 220); timers.push(t); });
+    later(5200, () => { apply(MELT); $('.marquee')?.classList.add('panic'); said.innerHTML = '<span class="dots">•••</span>'; });
+    later(6400, () => { said.textContent = BOT[1]; });
+    TOASTS.forEach((html, i) => later(6200 + i * 900, () => {
+      const t = document.createElement('div'); t.className = 'toast'; t.innerHTML = html; toasts.append(t);
+      if (innerWidth <= 700 && toasts.children.length > 2) toasts.firstElementChild.remove();
+    }));
+    if (!reduce) later(11000, () => {
+      const vh = innerHeight;
+      const pieces = [...document.querySelectorAll('.hero .shot, .go > *, .hero h1, .badge, .metrics li, .powered span, .testis figure, .announce, .bot, .cookie, .lede, .roles li, .lead li, .room, .say p, .marquee, h2, .list li, .pod img, .offers > div, .pick, .soc, .cta')]
+        .filter((el) => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < vh && r.width > 0; }).slice(0, 18);
+      pieces.forEach((el, i) => {
+        const r = el.getBoundingClientRect(), spin = (Math.random() * 50 - 25) * (r.width < 300 ? 2 : 1);
+        falls.push(el.animate([{ transform: 'none' }, { transform: `translateY(${vh - r.top + 120}px) rotate(${spin}deg)` }],
+          { duration: 900 + Math.random() * 500, delay: i * 90 + Math.random() * 120, easing: 'cubic-bezier(0.55, 0, 1, 0.45)', fill: 'forwards' }));
+      });
+    });
+    later(reduce ? 11000 : 12600, () => { toasts.replaceChildren(); cookie.hidden = true; bot.hidden = true;
+      const n = Math.round((performance.now() - started) / 1000); crash.querySelector('.secs').textContent = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen'][n] || String(n);
+      crash.hidden = false; crash.querySelector('.back').focus({ preventScroll: true }); });
+  }
+
+  function swap(next, from) {
+    const change = () => {
+      on = next; root.classList.toggle('demo', on); toggle.setAttribute('aria-pressed', String(on));
+      timers.forEach(clearTimeout); timers.forEach(clearInterval); timers = [];
+      if (on) { apply(DEMO); for (const [sel, list] of Object.entries(LISTS)) document.querySelectorAll(sel).forEach((el, i) => set(el, list[i] ?? el.innerHTML)); meltdown(); }
+      else { falls.forEach((f) => f.cancel()); falls = []; restore(); toasts.replaceChildren(); crash.hidden = true; $('.marquee')?.classList.remove('panic'); acc.classList.remove('bad'); acc.querySelector('b').textContent = '99.9%'; }
+    };
+    if (!document.startViewTransition || still()) { change(); return Promise.resolve(); }
+    const r = from?.getBoundingClientRect();
+    if (r) { root.style.setProperty('--vx', r.left + r.width / 2 + 'px'); root.style.setProperty('--vy', r.top + r.height / 2 + 'px'); }
+    root.dataset.vt = next ? 'in' : 'out';
+    return document.startViewTransition(change).finished.finally(() => delete root.dataset.vt);
+  }
+
+  toggle.addEventListener('click', () => swap(!on, toggle));
+  document.addEventListener('click', (e) => { const w = e.target.closest('.demo-word'); if (w && !on) swap(true, w); });
+  crash.querySelector('.back').addEventListener('click', () => {
+    crash.hidden = true;
+    swap(false).then(() => setTimeout(() => window.smashPlate && window.smashPlate(), 120));
+    toggle.focus({ preventScroll: true });
+  });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && on) swap(false); });
+})();
+</script>
+</body>
+</html>

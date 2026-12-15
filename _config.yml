@@ -1,17 +1,23 @@
-remote_theme: pages-themes/primer
-plugins:
-  - jekyll-remote-theme # add this line to the plugins list if you already have one
-  - jekyll-seo-tag
-
-title: Almog Baku - LLM engineering and entrepreneur
+# The homepage is a hand-written static page (index.html); Jekyll only builds llms.txt, the sitemap and 404.html.
+title: Almog Baku – AI engineering leader & fractional CTO
 description: >-
-  Experienced LLM developer and strategist. Helped to build and deploy dozens of LLM projects, from idea to production,
-  for early-stage startups and enterprises. The Father of Contexts. The author of the "LLM Magic Triangle Principles".
+  Everyone has an AI demo. I lead the teams that ship. Fractional CTO, AI workshops and LLM architecture, from the
+  founder of GenAI Israel.
+url: https://almogbaku.com
 
-# Build settings
+plugins:
+  - jekyll-sitemap
+
 markdown: kramdown
 kramdown:
   input: GFM
-  syntax_highlighter: rouge
 
-show_downloads: false
+exclude:
+  - README.md
+  - PRODUCT.md
+  - DESIGN.md
+  - .idea
+  - .impeccable
+  - Gemfile
+  - Gemfile.lock
+  - vendor
