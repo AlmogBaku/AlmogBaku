@@ -7,7 +7,7 @@ of LLM apps and agents deployed to production.
 
 - Author, [The LLM Triangle Principle][ltp]
 - Founder, [GenAI Israel](https://llm.org.il)
-- Serial founder
+- 3x Founder (1 exit)
 - AWS Superstar for AI
 
 I build agents that run in production, and I write and talk about it bluntly. Mostly about what broke, and what it took
@@ -63,8 +63,8 @@ Uplifted, Proceed, Rimoto.
   – Making Software (Osim Tochna), episode 165. Podcast, in Hebrew.
 - [Is Data Science a Dying Job?](https://open.spotify.com/episode/5j9513kijaRxJ30ixcFpTE) – The MLOps Podcast. Podcast,
   in English.
-- [AI Infra Stories](https://creators.spotify.com/pod/show/ai-infra-stories/) – Podcast I hosted with world-class AI
-  infrastructure experts, in English.
+- [AI Infra Stories](https://creators.spotify.com/pod/show/ai-infra-stories/) – Podcast I hosted with the engineers who
+  build AI infrastructure, in English.
 
 ### Writing
 
@@ -81,7 +81,7 @@ Uplifted, Proceed, Rimoto.
 
 ## My podcast: Artificial Thoughts
 
-The GenAI Israel podcast. I sit down with the builders who push AI forward, to talk about the ideas shaping what comes
+The GenAI Israel podcast, in Hebrew. I sit down with the builders who push AI forward, to talk about the ideas shaping what comes
 next and what it takes to make them real. No hype. No news recaps. Original thinking, backed by real stories.
 
 [Listen](https://llm.org.il/podcast) · [Spotify](https://open.spotify.com/show/7Fp1mBqy1fEY4CHYuthWj1) ·

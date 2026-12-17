@@ -96,7 +96,13 @@
   @media (max-width: 359px) { h1 .nw { white-space: normal; } }
   @media (max-width: 380px) { .bar nav { gap: 1rem; font-size: 0.95rem; } .name a { font-size: 1.15rem; } }
   .lede { margin: 1.75rem 0 0; font-size: 1.35rem; line-height: 1.4; max-width: 34rem; text-wrap: pretty; }
-  .roles { margin: 1.75rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; font-weight: 700; color: var(--mustard); }
+  .roles { margin: 1.75rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.35rem calc(46px + 1.8rem); font-weight: 700; color: var(--mustard); overflow: hidden; }
+  /* a small pink mustache sits in each gap; the one before an item that starts a line falls outside the list and is clipped */
+  .roles li { position: relative; }
+  .roles li::before {
+    content: ""; position: absolute; top: 50%; left: calc(-0.9rem - 46px); width: 46px; height: 14px; margin-top: -7px;
+    background: url(assets/curl-pink.png) 0 0 / 46px 14px no-repeat; image-rendering: pixelated;
+  }
   .shot { margin: 0.75rem 0 0; position: relative; }
   .shot img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 6px solid var(--bleach); box-shadow: 14px 14px 0 var(--pink); background: #2a2a2a; }
 
@@ -418,7 +424,8 @@
   html.demo .cta:hover { background: #ff5252; transform: translateY(-3px); box-shadow: 0 8px 25px rgba(0,0,0,0.3); }
   html.demo .go a:not(.cta) { color: #fff; }
   html.demo .go a:not(.cta) .px { color: #feca57; }
-  html.demo .roles { justify-content: center; color: #feca57; }
+  html.demo .roles { justify-content: center; column-gap: 1.5rem; overflow: visible; color: #feca57; }
+  html.demo .roles li::before { content: none; }
   html.demo .badge { background: rgba(255,255,255,0.2); border: 0; color: #fff; }
   html.demo .metrics li { background: rgba(255,255,255,0.15); border: 0; border-radius: 15px; color: #fff; }
   html.demo .metrics b { color: #feca57; font-size: 2rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
@@ -609,7 +616,7 @@
     <ul class="roles">
         <li>Author, The LLM Triangle Principle</li>
         <li>Founder, GenAI Israel</li>
-        <li>Serial founder</li>
+        <li>3x Founder (1 exit)</li>
         <li>AWS Superstar for AI</li>
       </ul>
 
@@ -708,7 +715,7 @@
             <li><a href="https://www.podbean.com/ew/pb-a2gr4-1984c3c">Are Evals a Scam? Feedback Is All You Need</a><span>ExplAInable Podcast. Podcast, in Hebrew.</span></li>
             <li><a href="https://www.osimhistoria.com/software/ep165-llm">From a PoC to a Product: The Hidden Challenges of Deploying LLM Applications</a><span>Making Software (Osim Tochna), episode 165. Podcast, in Hebrew.</span></li>
             <li><a href="https://open.spotify.com/episode/5j9513kijaRxJ30ixcFpTE">Is Data Science a Dying Job?</a><span>The MLOps Podcast. Podcast, in English.</span></li>
-            <li><a href="https://creators.spotify.com/pod/show/ai-infra-stories/">AI Infra Stories</a><span>Podcast I hosted with world-class AI infrastructure experts, in English.</span></li>
+            <li><a href="https://creators.spotify.com/pod/show/ai-infra-stories/">AI Infra Stories</a><span>Podcast I hosted with the engineers who build AI infrastructure, in English.</span></li>
           </ul>
         </details>
       </div>
@@ -731,7 +738,7 @@
       <img src="assets/podcast.jpg" alt="Artificial Thoughts cover: a pixel microphone and the show's name" width="600" height="600" loading="lazy">
       <div>
         <h3>Artificial Thoughts</h3>
-        <p>The GenAI Israel podcast. I sit down with the builders who push AI forward, to talk about the ideas shaping what comes next and what it takes to make them real.</p>
+        <p>The GenAI Israel podcast, in Hebrew. I sit down with the builders who push AI forward, to talk about the ideas shaping what comes next and what it takes to make them real.</p>
         <p>No hype. No news recaps. Original thinking, backed by real stories.</p>
         <div class="actions">
           <a class="cta" href="https://llm.org.il/podcast"><svg class="px" viewBox="0 0 16 16" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M2 1h2v1h-2zM2 2h4v1h-4zM2 3h6v1h-6zM2 4h8v1h-8zM2 5h10v1h-10zM2 6h12v1h-12zM2 7h13v1h-13zM2 8h13v1h-13zM2 9h12v1h-12zM2 10h10v1h-10zM2 11h8v1h-8zM2 12h6v1h-6zM2 13h4v1h-4zM2 14h2v1h-2z"/></svg>Listen</a>
