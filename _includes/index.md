@@ -120,7 +120,9 @@ consultant, an exec, or a builder, whatever the problem needs.
 - **Workshops** – Hands-on workshops on AI engineering, AI SDLC and agents. We write code in the room, on your real
   problems.
 - **AI transformation** – I help you get real work out of AI agents inside your company. I design and build the agents,
-  tools and processes with your team, so they fit how you already work instead of getting bolted on.
+  tools and processes with your team, so they fit how you already work instead of getting bolted on. I run my own
+  company this way: at [Knitropic](https://knitropic.com/), agents handle the sales, haggle with factories, and design
+  custom knitted socks with our own knit-design technology.
 - **Technical talks** – I speak at conferences and on panels about AI infra and LLM apps at scale. My favorite part is
   the war stories: what broke in production, and how we fixed it.
 - **Strategic consulting** – Advice on AI investment and strategy. Sometimes it's a big call, sometimes a quick sanity
