@@ -110,6 +110,11 @@ PRs for bugs.
 - [Kubernetes](https://kubernetes.io/) – Contributor since 2016, focused on cloud-native big data and Kubernetes-native
   architectures.
 
+## I also make socks
+
+Most company socks go straight to the drawer. I founded [Knitropic](https://knitropic.com/) to make the other kind. We
+turn a startup's brand, or the campaign it's running, into custom knitted socks: one design, around the whole sock.
+
 ## Working with me
 
 Startups bring me in to move fast, enterprises to scale AI, and investors to check their AI bets. I show up as a
