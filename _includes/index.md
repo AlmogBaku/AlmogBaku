@@ -16,8 +16,9 @@ to make it stop breaking.
 I've contributed to Kubernetes since 2016. That's where I got my distributed-systems scars, and I bring them to every AI
 system I build.
 
-My agents also run a company. [Knitropic](https://knitropic.com/) makes custom knitted socks, and an army of agents and
-MCPs does the sales, the design, the haggling with factories and the production prep. I just make the calls.
+My agents also run a company. [Knitropic](https://knitropic.com/) makes custom knitted socks. The designs aren't
+generated images: we built our own technology for designing knits, stitch by stitch. Agents and MCPs run it, along with
+the sales, the haggling with factories and the production prep. I just make the calls.
 
 Work with me: [email][mailto] · [office hours][office-hours] (free, for the community) ·
 [LinkedIn][linkedin] · [GitHub][github] · [X][x]
