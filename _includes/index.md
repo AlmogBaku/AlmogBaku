@@ -110,10 +110,17 @@ PRs for bugs.
 - [Kubernetes](https://kubernetes.io/) – Contributor since 2016, focused on cloud-native big data and Kubernetes-native
   architectures.
 
-## I also make socks
+## My agents run a company
 
-Most company socks go straight to the drawer. I founded [Knitropic](https://knitropic.com/) to make the other kind. We
-turn a startup's brand, or the campaign it's running, into custom knitted socks: one design, around the whole sock.
+[Knitropic](https://knitropic.com/) makes custom knitted socks for startups. It's a fully AI-driven company, run by an
+army of agents wired up with MCPs.
+
+- **Sales** – They research every lead, come up with the ideas and build the pitch.
+- **Design** – They design the whole sock, down to the single stitch.
+- **Negotiation** – They compare factories and haggle over the price.
+- **Production** – They prepare everything the factory needs to knit, and chase the deadlines.
+
+I make the calls. They do the work.
 
 ## Working with me
 
